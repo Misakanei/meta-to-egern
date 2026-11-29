@@ -10,6 +10,7 @@ domain_set:
 - ipv6test.wcode.net
 - mip.chinaz.com
 - v6test.ipgg.cn
+- whois.pconline.com.cn
 domain_suffix_set:
 - chaip.me
 - check-host.cn
@@ -55,4 +56,3 @@ domain_suffix_set:
 - todetect.cn
 - whatip.cn
 - whatismyip.com.cn
-- whois.pconline.com.cn

@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "2dde1a519985f7822ed291c498f31e52a4621851",
+  "upstream_sha": "392a6fcbabfda5d4d4e3948e723aa29f312ba926",
   "categories": {
     "geosite": 2026,
     "geoip": 260,
@@ -1510,7 +1510,7 @@
       },
       "category-entertainment": {
         "path": "rules/geosite/category-entertainment.yaml",
-        "count": 2164
+        "count": 2165
       },
       "category-entertainment@!cn": {
         "path": "rules/geosite/category-entertainment@!cn.yaml",
@@ -1598,7 +1598,7 @@
       },
       "category-games-!cn": {
         "path": "rules/geosite/category-games-!cn.yaml",
-        "count": 883
+        "count": 884
       },
       "category-games-!cn@ads": {
         "path": "rules/geosite/category-games-!cn@ads.yaml",
@@ -1630,7 +1630,7 @@
       },
       "category-games": {
         "path": "rules/geosite/category-games.yaml",
-        "count": 1067
+        "count": 1068
       },
       "category-games@ads": {
         "path": "rules/geosite/category-games@ads.yaml",
@@ -1670,7 +1670,7 @@
       },
       "category-ip-geo-detect": {
         "path": "rules/geosite/category-ip-geo-detect.yaml",
-        "count": 1682
+        "count": 1703
       },
       "category-ip-geo-detect@!cn": {
         "path": "rules/geosite/category-ip-geo-detect@!cn.yaml",
@@ -1842,7 +1842,7 @@
       },
       "category-public-tracker": {
         "path": "rules/geosite/category-public-tracker.yaml",
-        "count": 438
+        "count": 262
       },
       "category-remote-control": {
         "path": "rules/geosite/category-remote-control.yaml",
@@ -6474,7 +6474,7 @@
       },
       "snk": {
         "path": "rules/geosite/snk.yaml",
-        "count": 3
+        "count": 4
       },
       "snodehome": {
         "path": "rules/geosite/snodehome.yaml",
