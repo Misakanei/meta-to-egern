@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "392a6fcbabfda5d4d4e3948e723aa29f312ba926",
+  "upstream_sha": "013293aee016d9d2e9d4999cffbae91445dd38f3",
   "categories": {
     "geosite": 2026,
     "geoip": 260,
@@ -1546,7 +1546,7 @@
       },
       "category-flight-simulator": {
         "path": "rules/geosite/category-flight-simulator.yaml",
-        "count": 79
+        "count": 81
       },
       "category-food-cn": {
         "path": "rules/geosite/category-food-cn.yaml",
@@ -3302,7 +3302,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27249
+        "count": 27250
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
