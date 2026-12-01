@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "013293aee016d9d2e9d4999cffbae91445dd38f3",
+  "upstream_sha": "d937cf3145c4e086d941df59fe718ae4b583e2a8",
   "categories": {
     "geosite": 2026,
     "geoip": 260,
@@ -290,11 +290,11 @@
       },
       "alibaba": {
         "path": "rules/geosite/alibaba.yaml",
-        "count": 467
+        "count": 468
       },
       "alibaba@!cn": {
         "path": "rules/geosite/alibaba@!cn.yaml",
-        "count": 38
+        "count": 39
       },
       "alibaba@ads": {
         "path": "rules/geosite/alibaba@ads.yaml",
@@ -310,11 +310,11 @@
       },
       "alibabacloud": {
         "path": "rules/geosite/alibabacloud.yaml",
-        "count": 12
+        "count": 13
       },
       "alibabacloud@!cn": {
         "path": "rules/geosite/alibabacloud@!cn.yaml",
-        "count": 8
+        "count": 9
       },
       "alibabacloud@cn": {
         "path": "rules/geosite/alibabacloud@cn.yaml",
@@ -554,7 +554,7 @@
       },
       "apple": {
         "path": "rules/geosite/apple.yaml",
-        "count": 1666
+        "count": 1671
       },
       "apple@ads": {
         "path": "rules/geosite/apple@ads.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-cn": {
         "path": "rules/geosite/category-ai-cn.yaml",
-        "count": 129
+        "count": 133
       },
       "category-ai-ru": {
         "path": "rules/geosite/category-ai-ru.yaml",
@@ -1350,11 +1350,11 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8554
+        "count": 8560
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
-        "count": 15
+        "count": 16
       },
       "category-companies@ads": {
         "path": "rules/geosite/category-companies@ads.yaml",
@@ -1390,7 +1390,7 @@
       },
       "category-dev-cn": {
         "path": "rules/geosite/category-dev-cn.yaml",
-        "count": 134
+        "count": 135
       },
       "category-dev-cn@ads": {
         "path": "rules/geosite/category-dev-cn@ads.yaml",
@@ -3302,11 +3302,11 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27250
+        "count": 27251
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5458
+        "count": 5461
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
@@ -3362,7 +3362,7 @@
       },
       "gitee": {
         "path": "rules/geosite/gitee.yaml",
-        "count": 2
+        "count": 3
       },
       "github-copilot": {
         "path": "rules/geosite/github-copilot.yaml",
@@ -3906,7 +3906,7 @@
       },
       "icloud": {
         "path": "rules/geosite/icloud.yaml",
-        "count": 52
+        "count": 53
       },
       "icloud@cn": {
         "path": "rules/geosite/icloud@cn.yaml",
@@ -5554,7 +5554,7 @@
       },
       "oschina": {
         "path": "rules/geosite/oschina.yaml",
-        "count": 3
+        "count": 4
       },
       "oskelly": {
         "path": "rules/geosite/oskelly.yaml",

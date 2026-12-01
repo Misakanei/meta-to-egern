@@ -116,7 +116,6 @@ domain_set:
 - appldnld.apple.com
 - appldnld.g.aaplimg.com
 - apple-tv-plus-press.apple.com
-- apple.com.akadns.net
 - appleid.cdn-apple.com
 - appleworldwidedeveloper.hb-api.omtrdc.net
 - appleworldwidedeveloper.sc.omtrdc.net
@@ -213,7 +212,6 @@ domain_set:
 - collaborate.download.prss.microsoft.com
 - collaborateppe.download.prss.microsoft.com
 - communities.apple.com
-- configuration-lb.ls-apple.com.akadns.net
 - configuration.apple.com
 - configuration.apple.com.akadns.net
 - configuration.ls.apple.com
@@ -615,7 +613,6 @@ domain_set:
 - psg-int-eastus.cloudapp.net
 - publicassets.cdn-apple.com
 - publicca.googleapis.com
-- push-apple.com.akadns.net
 - qiao-cn.com
 - qpx.googleflights.net
 - qualcomm.sc.omtrdc.net
@@ -968,7 +965,6 @@ domain_set:
 - wwis-dubc1-vip97.adobe.com
 - wwis-dubc1-vip98.adobe.com
 - wwis-dubc1-vip99.adobe.com
-- www-cdn.icloud.com.akadns.net
 - www-google-analytics.l.google.com
 - www-googletagmanager.l.google.com
 - www.apple.com
@@ -1263,6 +1259,7 @@ domain_suffix_set:
 - alibabacloud.com.my
 - alibabacloud.com.sg
 - alibabacloud.com.tw
+- alibabacloudsso.com
 - alicloud.com
 - alienware.ae
 - alienware.at
@@ -1522,6 +1519,7 @@ domain_suffix_set:
 - apple-store.net
 - apple-store.wang
 - apple-studies.com
+- apple-support.akadns.net
 - apple-usa.net
 - apple-watch.com.ru
 - apple.ae
@@ -1545,6 +1543,7 @@ domain_suffix_set:
 - apple.co.uk
 - apple.com
 - apple.com.af
+- apple.com.akadns.net
 - apple.com.au
 - apple.com.bo
 - apple.com.br
@@ -1552,6 +1551,7 @@ domain_suffix_set:
 - apple.com.co
 - apple.com.de
 - apple.com.do
+- apple.com.edgekey.net
 - apple.com.gr
 - apple.com.gy
 - apple.com.jm
@@ -2845,6 +2845,7 @@ domain_suffix_set:
 - cdkworkshop.com
 - cdmatech.com
 - cdn-apple.com
+- cdn-apple.com.akadns.net
 - cdn-vk.net
 - cdn-vk.ru
 - cdninstagram.com
@@ -4931,7 +4932,9 @@ domain_suffix_set:
 - icloud-sandbox.com
 - icloud.ch
 - icloud.com
+- icloud.com.akadns.net
 - icloud.com.cn
+- icloud.com.edgekey.net
 - icloud.de
 - icloud.ee
 - icloud.fi
@@ -5746,6 +5749,7 @@ domain_suffix_set:
 - lovemarca.com
 - lovina.app
 - lrfdsoftware.com
+- ls-apple.com.akadns.net
 - luckysrv.de
 - lunchwithpype.com
 - lvcampaign.com
@@ -6638,6 +6642,7 @@ domain_suffix_set:
 - oracleimg.com
 - oracleinfinity.io
 - orbitera.com
+- origin-apple.com.akadns.net
 - orithegame.com
 - orthopaedic-cadcam.com
 - orthotics-cadcam.com
@@ -6814,6 +6819,7 @@ domain_suffix_set:
 - publicsuffix.org
 - publishproxy.com
 - pullstring.net
+- push-apple.com.akadns.net
 - pushgrow.io
 - pv-cdn.net
 - pwabuilder.com

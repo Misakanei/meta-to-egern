@@ -104,8 +104,6 @@ domain_suffix_set:
 - 123912.com
 - 123952.com
 - 123957.com
-- 123juzi.com
-- 123juzi.net
 - 123pan.cn
 - 123pan.com
 - 123panpay.com
@@ -1006,6 +1004,9 @@ domain_suffix_set:
 - chashebao.com
 - chat.top
 - chatglm.cn
+- chatterfly.cn
+- chatterfly.tencent.com
+- chatterflycdn.com
 - chaz.fun
 - chazhengla.com
 - chazidian.com
@@ -2034,6 +2035,7 @@ domain_suffix_set:
 - gitcode.net
 - gitee.com
 - gitee.io
+- giteeusercontent.com
 - gitv.cn
 - gitv.tv
 - gjgbdszt.cn
@@ -4803,6 +4805,7 @@ domain_suffix_set:
 - wooyun.org
 - woozooo.com
 - workbuddy.cn
+- workbuddy.host
 - workercn.cn
 - worktile.com
 - worldofship.cn

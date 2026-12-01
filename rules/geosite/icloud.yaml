@@ -1,7 +1,5 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/icloud.yaml
-domain_set:
-- www-cdn.icloud.com.akadns.net
 domain_suffix_set:
 - apple-icloud.cn
 - appleicloud.cn
@@ -13,7 +11,9 @@ domain_suffix_set:
 - icloud-sandbox.com
 - icloud.ch
 - icloud.com
+- icloud.com.akadns.net
 - icloud.com.cn
+- icloud.com.edgekey.net
 - icloud.de
 - icloud.ee
 - icloud.fi
