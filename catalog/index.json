@@ -1,9 +1,9 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "d937cf3145c4e086d941df59fe718ae4b583e2a8",
+  "upstream_sha": "5cd0bff8713cd111d97cda586078da09d150924f",
   "categories": {
-    "geosite": 2026,
+    "geosite": 2030,
     "geoip": 260,
     "lite/geosite": 24,
     "lite/geoip": 12
@@ -1202,7 +1202,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 219
+        "count": 223
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1218,7 +1218,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 219
+        "count": 223
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1336,6 +1336,14 @@
         "path": "rules/geosite/category-cdn-cn@telemetry.yaml",
         "count": 1
       },
+      "category-cn-expat": {
+        "path": "rules/geosite/category-cn-expat.yaml",
+        "count": 384
+      },
+      "category-cn-expat@!cn": {
+        "path": "rules/geosite/category-cn-expat@!cn.yaml",
+        "count": 384
+      },
       "category-collaborate-cn": {
         "path": "rules/geosite/category-collaborate-cn.yaml",
         "count": 26
@@ -1350,7 +1358,7 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8560
+        "count": 8562
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
@@ -1454,7 +1462,7 @@
       },
       "category-education-cn": {
         "path": "rules/geosite/category-education-cn.yaml",
-        "count": 202
+        "count": 214
       },
       "category-education-cn@ads": {
         "path": "rules/geosite/category-education-cn@ads.yaml",
@@ -1490,7 +1498,7 @@
       },
       "category-entertainment-cn": {
         "path": "rules/geosite/category-entertainment-cn.yaml",
-        "count": 717
+        "count": 734
       },
       "category-entertainment-cn@ads": {
         "path": "rules/geosite/category-entertainment-cn@ads.yaml",
@@ -1614,7 +1622,7 @@
       },
       "category-games-cn": {
         "path": "rules/geosite/category-games-cn.yaml",
-        "count": 184
+        "count": 197
       },
       "category-games-cn@ads": {
         "path": "rules/geosite/category-games-cn@ads.yaml",
@@ -1630,7 +1638,7 @@
       },
       "category-games": {
         "path": "rules/geosite/category-games.yaml",
-        "count": 1068
+        "count": 1081
       },
       "category-games@ads": {
         "path": "rules/geosite/category-games@ads.yaml",
@@ -1690,7 +1698,7 @@
       },
       "category-logistics-cn": {
         "path": "rules/geosite/category-logistics-cn.yaml",
-        "count": 158
+        "count": 160
       },
       "category-logistics-cn@ads": {
         "path": "rules/geosite/category-logistics-cn@ads.yaml",
@@ -1702,7 +1710,7 @@
       },
       "category-media-cn": {
         "path": "rules/geosite/category-media-cn.yaml",
-        "count": 461
+        "count": 464
       },
       "category-media-cn@ads": {
         "path": "rules/geosite/category-media-cn@ads.yaml",
@@ -1926,7 +1934,7 @@
       },
       "category-social-media-cn": {
         "path": "rules/geosite/category-social-media-cn.yaml",
-        "count": 54
+        "count": 57
       },
       "category-social-media-cn@ads": {
         "path": "rules/geosite/category-social-media-cn@ads.yaml",
@@ -2042,7 +2050,7 @@
       },
       "cctv": {
         "path": "rules/geosite/cctv.yaml",
-        "count": 44
+        "count": 47
       },
       "cctv@ads": {
         "path": "rules/geosite/cctv@ads.yaml",
@@ -2114,7 +2122,7 @@
       },
       "chinamobile": {
         "path": "rules/geosite/chinamobile.yaml",
-        "count": 39
+        "count": 41
       },
       "chinamobile@!cn": {
         "path": "rules/geosite/chinamobile@!cn.yaml",
@@ -2126,7 +2134,7 @@
       },
       "chinapost": {
         "path": "rules/geosite/chinapost.yaml",
-        "count": 19
+        "count": 20
       },
       "chinapower": {
         "path": "rules/geosite/chinapower.yaml",
@@ -2138,7 +2146,7 @@
       },
       "chinatelecom": {
         "path": "rules/geosite/chinatelecom.yaml",
-        "count": 21
+        "count": 22
       },
       "chinatelecom@!cn": {
         "path": "rules/geosite/chinatelecom@!cn.yaml",
@@ -3302,11 +3310,11 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27251
+        "count": 27247
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5461
+        "count": 5551
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
@@ -3582,7 +3590,7 @@
       },
       "haier": {
         "path": "rules/geosite/haier.yaml",
-        "count": 4
+        "count": 7
       },
       "hainanairlines": {
         "path": "rules/geosite/hainanairlines.yaml",
@@ -3678,7 +3686,7 @@
       },
       "hisense": {
         "path": "rules/geosite/hisense.yaml",
-        "count": 6
+        "count": 8
       },
       "hitun": {
         "path": "rules/geosite/hitun.yaml",
@@ -3862,7 +3870,7 @@
       },
       "hupu": {
         "path": "rules/geosite/hupu.yaml",
-        "count": 4
+        "count": 5
       },
       "hupun": {
         "path": "rules/geosite/hupun.yaml",
@@ -4682,7 +4690,7 @@
       },
       "mailru-group": {
         "path": "rules/geosite/mailru-group.yaml",
-        "count": 300
+        "count": 301
       },
       "mailru-group@ads": {
         "path": "rules/geosite/mailru-group@ads.yaml",
@@ -4694,7 +4702,7 @@
       },
       "mailru": {
         "path": "rules/geosite/mailru.yaml",
-        "count": 300
+        "count": 301
       },
       "mailru@ads": {
         "path": "rules/geosite/mailru@ads.yaml",
@@ -4828,9 +4836,13 @@
         "path": "rules/geosite/messenger.yaml",
         "count": 4
       },
+      "meta-ai": {
+        "path": "rules/geosite/meta-ai.yaml",
+        "count": 8
+      },
       "meta": {
         "path": "rules/geosite/meta.yaml",
-        "count": 556
+        "count": 557
       },
       "meta@ads": {
         "path": "rules/geosite/meta@ads.yaml",
@@ -4886,7 +4898,7 @@
       },
       "midea": {
         "path": "rules/geosite/midea.yaml",
-        "count": 10
+        "count": 13
       },
       "mihoyo-cn": {
         "path": "rules/geosite/mihoyo-cn.yaml",
@@ -5914,7 +5926,7 @@
       },
       "qihoo360": {
         "path": "rules/geosite/qihoo360.yaml",
-        "count": 112
+        "count": 117
       },
       "qihoo360@ads": {
         "path": "rules/geosite/qihoo360@ads.yaml",
@@ -6426,6 +6438,10 @@
       },
       "skyperfect": {
         "path": "rules/geosite/skyperfect.yaml",
+        "count": 7
+      },
+      "skyworth": {
+        "path": "rules/geosite/skyworth.yaml",
         "count": 7
       },
       "slack": {
@@ -7854,7 +7870,7 @@
       },
       "xueersi": {
         "path": "rules/geosite/xueersi.yaml",
-        "count": 12
+        "count": 15
       },
       "xueqiu": {
         "path": "rules/geosite/xueqiu.yaml",
@@ -7914,7 +7930,7 @@
       },
       "yokaverse": {
         "path": "rules/geosite/yokaverse.yaml",
-        "count": 7
+        "count": 9
       },
       "yomiuri": {
         "path": "rules/geosite/yomiuri.yaml",
