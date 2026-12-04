@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "5cd0bff8713cd111d97cda586078da09d150924f",
+  "upstream_sha": "153578760b18c9f01ad2e60ec98c59534c88c98e",
   "categories": {
     "geosite": 2030,
     "geoip": 260,
@@ -1278,7 +1278,7 @@
       },
       "category-bank-ru": {
         "path": "rules/geosite/category-bank-ru.yaml",
-        "count": 358
+        "count": 359
       },
       "category-bank-ru@ads": {
         "path": "rules/geosite/category-bank-ru@ads.yaml",
@@ -1538,7 +1538,7 @@
       },
       "category-finance": {
         "path": "rules/geosite/category-finance.yaml",
-        "count": 663
+        "count": 664
       },
       "category-finance@ads": {
         "path": "rules/geosite/category-finance@ads.yaml",
@@ -1874,7 +1874,7 @@
       },
       "category-ru": {
         "path": "rules/geosite/category-ru.yaml",
-        "count": 1179
+        "count": 1180
       },
       "category-ru@ads": {
         "path": "rules/geosite/category-ru@ads.yaml",
@@ -3310,11 +3310,11 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27247
+        "count": 27250
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5551
+        "count": 5574
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
@@ -5926,7 +5926,7 @@
       },
       "qihoo360": {
         "path": "rules/geosite/qihoo360.yaml",
-        "count": 117
+        "count": 116
       },
       "qihoo360@ads": {
         "path": "rules/geosite/qihoo360@ads.yaml",
@@ -7086,11 +7086,11 @@
       },
       "tld-!cn": {
         "path": "rules/geosite/tld-!cn.yaml",
-        "count": 829
+        "count": 817
       },
       "tld-cn": {
         "path": "rules/geosite/tld-cn.yaml",
-        "count": 49
+        "count": 48
       },
       "tld-opennic": {
         "path": "rules/geosite/tld-opennic.yaml",
@@ -8136,31 +8136,31 @@
     "geoip": {
       "ad": {
         "path": "rules/geoip/ad.yaml",
-        "count": 394
+        "count": 396
       },
       "ae": {
         "path": "rules/geoip/ae.yaml",
-        "count": 6466
+        "count": 6515
       },
       "af": {
         "path": "rules/geoip/af.yaml",
-        "count": 729
+        "count": 733
       },
       "ag": {
         "path": "rules/geoip/ag.yaml",
-        "count": 286
+        "count": 290
       },
       "ai": {
         "path": "rules/geoip/ai.yaml",
-        "count": 149
+        "count": 147
       },
       "al": {
         "path": "rules/geoip/al.yaml",
-        "count": 1278
+        "count": 1450
       },
       "am": {
         "path": "rules/geoip/am.yaml",
-        "count": 811
+        "count": 824
       },
       "ao": {
         "path": "rules/geoip/ao.yaml",
@@ -8168,35 +8168,35 @@
       },
       "aq": {
         "path": "rules/geoip/aq.yaml",
-        "count": 808
+        "count": 809
       },
       "ar": {
         "path": "rules/geoip/ar.yaml",
-        "count": 6018
+        "count": 5877
       },
       "as": {
         "path": "rules/geoip/as.yaml",
-        "count": 428
+        "count": 429
       },
       "at": {
         "path": "rules/geoip/at.yaml",
-        "count": 7004
+        "count": 6959
       },
       "au": {
         "path": "rules/geoip/au.yaml",
-        "count": 18069
+        "count": 18212
       },
       "aw": {
         "path": "rules/geoip/aw.yaml",
-        "count": 165
+        "count": 166
       },
       "ax": {
         "path": "rules/geoip/ax.yaml",
-        "count": 172
+        "count": 173
       },
       "az": {
         "path": "rules/geoip/az.yaml",
-        "count": 681
+        "count": 683
       },
       "ba": {
         "path": "rules/geoip/ba.yaml",
@@ -8204,39 +8204,39 @@
       },
       "bb": {
         "path": "rules/geoip/bb.yaml",
-        "count": 294
+        "count": 297
       },
       "bd": {
         "path": "rules/geoip/bd.yaml",
-        "count": 5088
+        "count": 5051
       },
       "be": {
         "path": "rules/geoip/be.yaml",
-        "count": 7376
+        "count": 7392
       },
       "bf": {
         "path": "rules/geoip/bf.yaml",
-        "count": 259
+        "count": 260
       },
       "bg": {
         "path": "rules/geoip/bg.yaml",
-        "count": 3293
+        "count": 3291
       },
       "bh": {
         "path": "rules/geoip/bh.yaml",
-        "count": 468
+        "count": 466
       },
       "bi": {
         "path": "rules/geoip/bi.yaml",
-        "count": 140
+        "count": 141
       },
       "bj": {
         "path": "rules/geoip/bj.yaml",
-        "count": 197
+        "count": 198
       },
       "bl": {
         "path": "rules/geoip/bl.yaml",
-        "count": 113
+        "count": 115
       },
       "bm": {
         "path": "rules/geoip/bm.yaml",
@@ -8244,27 +8244,27 @@
       },
       "bn": {
         "path": "rules/geoip/bn.yaml",
-        "count": 209
+        "count": 210
       },
       "bo": {
         "path": "rules/geoip/bo.yaml",
-        "count": 595
+        "count": 594
       },
       "bq": {
         "path": "rules/geoip/bq.yaml",
-        "count": 118
+        "count": 119
       },
       "br": {
         "path": "rules/geoip/br.yaml",
-        "count": 24022
+        "count": 24408
       },
       "bs": {
         "path": "rules/geoip/bs.yaml",
-        "count": 298
+        "count": 299
       },
       "bt": {
         "path": "rules/geoip/bt.yaml",
-        "count": 259
+        "count": 260
       },
       "bv": {
         "path": "rules/geoip/bv.yaml",
@@ -8272,19 +8272,19 @@
       },
       "bw": {
         "path": "rules/geoip/bw.yaml",
-        "count": 249
+        "count": 250
       },
       "by": {
         "path": "rules/geoip/by.yaml",
-        "count": 800
+        "count": 802
       },
       "bz": {
         "path": "rules/geoip/bz.yaml",
-        "count": 311
+        "count": 313
       },
       "ca": {
         "path": "rules/geoip/ca.yaml",
-        "count": 27882
+        "count": 28208
       },
       "cc": {
         "path": "rules/geoip/cc.yaml",
@@ -8292,35 +8292,35 @@
       },
       "cd": {
         "path": "rules/geoip/cd.yaml",
-        "count": 391
+        "count": 394
       },
       "cf": {
         "path": "rules/geoip/cf.yaml",
-        "count": 128
+        "count": 129
       },
       "cg": {
         "path": "rules/geoip/cg.yaml",
-        "count": 178
+        "count": 179
       },
       "ch": {
         "path": "rules/geoip/ch.yaml",
-        "count": 12117
+        "count": 12278
       },
       "ci": {
         "path": "rules/geoip/ci.yaml",
-        "count": 486
+        "count": 488
       },
       "ck": {
         "path": "rules/geoip/ck.yaml",
-        "count": 118
+        "count": 119
       },
       "cl": {
         "path": "rules/geoip/cl.yaml",
-        "count": 9651
+        "count": 10218
       },
       "cloudflare": {
         "path": "rules/geoip/cloudflare.yaml",
-        "count": 916
+        "count": 903
       },
       "cloudfront": {
         "path": "rules/geoip/cloudfront.yaml",
@@ -8328,27 +8328,27 @@
       },
       "cm": {
         "path": "rules/geoip/cm.yaml",
-        "count": 307
+        "count": 309
       },
       "cn": {
         "path": "rules/geoip/cn.yaml",
-        "count": 9735
+        "count": 5402
       },
       "co": {
         "path": "rules/geoip/co.yaml",
-        "count": 3924
+        "count": 3927
       },
       "cr": {
         "path": "rules/geoip/cr.yaml",
-        "count": 959
+        "count": 957
       },
       "cu": {
         "path": "rules/geoip/cu.yaml",
-        "count": 173
+        "count": 176
       },
       "cv": {
         "path": "rules/geoip/cv.yaml",
-        "count": 184
+        "count": 185
       },
       "cw": {
         "path": "rules/geoip/cw.yaml",
@@ -8360,23 +8360,23 @@
       },
       "cy": {
         "path": "rules/geoip/cy.yaml",
-        "count": 1529
+        "count": 1528
       },
       "cz": {
         "path": "rules/geoip/cz.yaml",
-        "count": 5863
+        "count": 5869
       },
       "de": {
         "path": "rules/geoip/de.yaml",
-        "count": 74089
+        "count": 74798
       },
       "dj": {
         "path": "rules/geoip/dj.yaml",
-        "count": 163
+        "count": 165
       },
       "dk": {
         "path": "rules/geoip/dk.yaml",
-        "count": 5171
+        "count": 5235
       },
       "dm": {
         "path": "rules/geoip/dm.yaml",
@@ -8384,23 +8384,23 @@
       },
       "do": {
         "path": "rules/geoip/do.yaml",
-        "count": 1086
+        "count": 1093
       },
       "dz": {
         "path": "rules/geoip/dz.yaml",
-        "count": 425
+        "count": 431
       },
       "ec": {
         "path": "rules/geoip/ec.yaml",
-        "count": 1367
+        "count": 1373
       },
       "ee": {
         "path": "rules/geoip/ee.yaml",
-        "count": 1830
+        "count": 1834
       },
       "eg": {
         "path": "rules/geoip/eg.yaml",
-        "count": 1003
+        "count": 1015
       },
       "eh": {
         "path": "rules/geoip/eh.yaml",
@@ -8408,31 +8408,31 @@
       },
       "er": {
         "path": "rules/geoip/er.yaml",
-        "count": 136
+        "count": 137
       },
       "es": {
         "path": "rules/geoip/es.yaml",
-        "count": 14949
+        "count": 15471
       },
       "et": {
         "path": "rules/geoip/et.yaml",
-        "count": 214
+        "count": 215
       },
       "facebook": {
         "path": "rules/geoip/facebook.yaml",
-        "count": 122
+        "count": 124
       },
       "fastly": {
         "path": "rules/geoip/fastly.yaml",
-        "count": 96
+        "count": 95
       },
       "fi": {
         "path": "rules/geoip/fi.yaml",
-        "count": 47119
+        "count": 47128
       },
       "fj": {
         "path": "rules/geoip/fj.yaml",
-        "count": 218
+        "count": 219
       },
       "fk": {
         "path": "rules/geoip/fk.yaml",
@@ -8440,31 +8440,31 @@
       },
       "fm": {
         "path": "rules/geoip/fm.yaml",
-        "count": 165
+        "count": 167
       },
       "fo": {
         "path": "rules/geoip/fo.yaml",
-        "count": 116
+        "count": 119
       },
       "fr": {
         "path": "rules/geoip/fr.yaml",
-        "count": 40127
+        "count": 40428
       },
       "ga": {
         "path": "rules/geoip/ga.yaml",
-        "count": 164
+        "count": 165
       },
       "gb": {
         "path": "rules/geoip/gb.yaml",
-        "count": 50707
+        "count": 50853
       },
       "gd": {
         "path": "rules/geoip/gd.yaml",
-        "count": 204
+        "count": 205
       },
       "ge": {
         "path": "rules/geoip/ge.yaml",
-        "count": 762
+        "count": 794
       },
       "gf": {
         "path": "rules/geoip/gf.yaml",
@@ -8472,43 +8472,43 @@
       },
       "gg": {
         "path": "rules/geoip/gg.yaml",
-        "count": 182
+        "count": 187
       },
       "gh": {
         "path": "rules/geoip/gh.yaml",
-        "count": 599
+        "count": 602
       },
       "gi": {
         "path": "rules/geoip/gi.yaml",
-        "count": 236
+        "count": 238
       },
       "gl": {
         "path": "rules/geoip/gl.yaml",
-        "count": 251
+        "count": 255
       },
       "gm": {
         "path": "rules/geoip/gm.yaml",
-        "count": 169
+        "count": 170
       },
       "gn": {
         "path": "rules/geoip/gn.yaml",
-        "count": 167
+        "count": 168
       },
       "google": {
         "path": "rules/geoip/google.yaml",
-        "count": 6915
+        "count": 6788
       },
       "gp": {
         "path": "rules/geoip/gp.yaml",
-        "count": 274
+        "count": 279
       },
       "gq": {
         "path": "rules/geoip/gq.yaml",
-        "count": 134
+        "count": 135
       },
       "gr": {
         "path": "rules/geoip/gr.yaml",
-        "count": 2625
+        "count": 2627
       },
       "gs": {
         "path": "rules/geoip/gs.yaml",
@@ -8516,7 +8516,7 @@
       },
       "gt": {
         "path": "rules/geoip/gt.yaml",
-        "count": 770
+        "count": 760
       },
       "gu": {
         "path": "rules/geoip/gu.yaml",
@@ -8524,15 +8524,15 @@
       },
       "gw": {
         "path": "rules/geoip/gw.yaml",
-        "count": 141
+        "count": 142
       },
       "gy": {
         "path": "rules/geoip/gy.yaml",
-        "count": 160
+        "count": 161
       },
       "hk": {
         "path": "rules/geoip/hk.yaml",
-        "count": 16082
+        "count": 16057
       },
       "hm": {
         "path": "rules/geoip/hm.yaml",
@@ -8540,131 +8540,131 @@
       },
       "hn": {
         "path": "rules/geoip/hn.yaml",
-        "count": 628
+        "count": 634
       },
       "hr": {
         "path": "rules/geoip/hr.yaml",
-        "count": 1138
+        "count": 1140
       },
       "ht": {
         "path": "rules/geoip/ht.yaml",
-        "count": 218
+        "count": 219
       },
       "hu": {
         "path": "rules/geoip/hu.yaml",
-        "count": 2905
+        "count": 2980
       },
       "id": {
         "path": "rules/geoip/id.yaml",
-        "count": 11228
+        "count": 11271
       },
       "ie": {
         "path": "rules/geoip/ie.yaml",
-        "count": 9645
+        "count": 9768
       },
       "il": {
         "path": "rules/geoip/il.yaml",
-        "count": 4267
+        "count": 4271
       },
       "im": {
         "path": "rules/geoip/im.yaml",
-        "count": 349
+        "count": 352
       },
       "in": {
         "path": "rules/geoip/in.yaml",
-        "count": 21687
+        "count": 21934
       },
       "io": {
         "path": "rules/geoip/io.yaml",
-        "count": 107
+        "count": 108
       },
       "iq": {
         "path": "rules/geoip/iq.yaml",
-        "count": 1652
+        "count": 1672
       },
       "ir": {
         "path": "rules/geoip/ir.yaml",
-        "count": 2778
+        "count": 2764
       },
       "is": {
         "path": "rules/geoip/is.yaml",
-        "count": 850
+        "count": 853
       },
       "it": {
         "path": "rules/geoip/it.yaml",
-        "count": 13699
+        "count": 13736
       },
       "je": {
         "path": "rules/geoip/je.yaml",
-        "count": 219
+        "count": 222
       },
       "jm": {
         "path": "rules/geoip/jm.yaml",
-        "count": 380
+        "count": 382
       },
       "jo": {
         "path": "rules/geoip/jo.yaml",
-        "count": 630
+        "count": 634
       },
       "jp": {
         "path": "rules/geoip/jp.yaml",
-        "count": 17973
+        "count": 18165
       },
       "ke": {
         "path": "rules/geoip/ke.yaml",
-        "count": 1343
+        "count": 1353
       },
       "kg": {
         "path": "rules/geoip/kg.yaml",
-        "count": 451
+        "count": 453
       },
       "kh": {
         "path": "rules/geoip/kh.yaml",
-        "count": 759
+        "count": 761
       },
       "ki": {
         "path": "rules/geoip/ki.yaml",
-        "count": 200
+        "count": 203
       },
       "km": {
         "path": "rules/geoip/km.yaml",
-        "count": 121
+        "count": 122
       },
       "kn": {
         "path": "rules/geoip/kn.yaml",
-        "count": 182
+        "count": 183
       },
       "kp": {
         "path": "rules/geoip/kp.yaml",
-        "count": 542
+        "count": 543
       },
       "kr": {
         "path": "rules/geoip/kr.yaml",
-        "count": 5671
+        "count": 6404
       },
       "kw": {
         "path": "rules/geoip/kw.yaml",
-        "count": 1150
+        "count": 624
       },
       "ky": {
         "path": "rules/geoip/ky.yaml",
-        "count": 245
+        "count": 246
       },
       "kz": {
         "path": "rules/geoip/kz.yaml",
-        "count": 2379
+        "count": 2367
       },
       "la": {
         "path": "rules/geoip/la.yaml",
-        "count": 275
+        "count": 276
       },
       "lb": {
         "path": "rules/geoip/lb.yaml",
-        "count": 630
+        "count": 632
       },
       "lc": {
         "path": "rules/geoip/lc.yaml",
-        "count": 197
+        "count": 199
       },
       "li": {
         "path": "rules/geoip/li.yaml",
@@ -8672,55 +8672,55 @@
       },
       "lk": {
         "path": "rules/geoip/lk.yaml",
-        "count": 1236
+        "count": 487
       },
       "lr": {
         "path": "rules/geoip/lr.yaml",
-        "count": 186
+        "count": 188
       },
       "ls": {
         "path": "rules/geoip/ls.yaml",
-        "count": 154
+        "count": 155
       },
       "lt": {
         "path": "rules/geoip/lt.yaml",
-        "count": 4513
+        "count": 5371
       },
       "lu": {
         "path": "rules/geoip/lu.yaml",
-        "count": 1960
+        "count": 1975
       },
       "lv": {
         "path": "rules/geoip/lv.yaml",
-        "count": 1723
+        "count": 1725
       },
       "ly": {
         "path": "rules/geoip/ly.yaml",
-        "count": 239
+        "count": 240
       },
       "ma": {
         "path": "rules/geoip/ma.yaml",
-        "count": 738
+        "count": 615
       },
       "mc": {
         "path": "rules/geoip/mc.yaml",
-        "count": 348
+        "count": 349
       },
       "md": {
         "path": "rules/geoip/md.yaml",
-        "count": 2735
+        "count": 2749
       },
       "me": {
         "path": "rules/geoip/me.yaml",
-        "count": 258
+        "count": 259
       },
       "mf": {
         "path": "rules/geoip/mf.yaml",
-        "count": 166
+        "count": 167
       },
       "mg": {
         "path": "rules/geoip/mg.yaml",
-        "count": 199
+        "count": 200
       },
       "mh": {
         "path": "rules/geoip/mh.yaml",
@@ -8728,19 +8728,19 @@
       },
       "mk": {
         "path": "rules/geoip/mk.yaml",
-        "count": 418
+        "count": 422
       },
       "ml": {
         "path": "rules/geoip/ml.yaml",
-        "count": 160
+        "count": 161
       },
       "mm": {
         "path": "rules/geoip/mm.yaml",
-        "count": 787
+        "count": 788
       },
       "mn": {
         "path": "rules/geoip/mn.yaml",
-        "count": 502
+        "count": 512
       },
       "mo": {
         "path": "rules/geoip/mo.yaml",
@@ -8752,55 +8752,55 @@
       },
       "mq": {
         "path": "rules/geoip/mq.yaml",
-        "count": 242
+        "count": 251
       },
       "mr": {
         "path": "rules/geoip/mr.yaml",
-        "count": 166
+        "count": 167
       },
       "ms": {
         "path": "rules/geoip/ms.yaml",
-        "count": 95
+        "count": 96
       },
       "mt": {
         "path": "rules/geoip/mt.yaml",
-        "count": 440
+        "count": 441
       },
       "mu": {
         "path": "rules/geoip/mu.yaml",
-        "count": 749
+        "count": 755
       },
       "mv": {
         "path": "rules/geoip/mv.yaml",
-        "count": 239
+        "count": 240
       },
       "mw": {
         "path": "rules/geoip/mw.yaml",
-        "count": 231
+        "count": 233
       },
       "mx": {
         "path": "rules/geoip/mx.yaml",
-        "count": 6428
+        "count": 6586
       },
       "my": {
         "path": "rules/geoip/my.yaml",
-        "count": 4070
+        "count": 4102
       },
       "mz": {
         "path": "rules/geoip/mz.yaml",
-        "count": 278
+        "count": 279
       },
       "na": {
         "path": "rules/geoip/na.yaml",
-        "count": 233
+        "count": 235
       },
       "nc": {
         "path": "rules/geoip/nc.yaml",
-        "count": 188
+        "count": 190
       },
       "ne": {
         "path": "rules/geoip/ne.yaml",
-        "count": 146
+        "count": 147
       },
       "netflix": {
         "path": "rules/geoip/netflix.yaml",
@@ -8808,75 +8808,75 @@
       },
       "nf": {
         "path": "rules/geoip/nf.yaml",
-        "count": 111
+        "count": 112
       },
       "ng": {
         "path": "rules/geoip/ng.yaml",
-        "count": 1709
+        "count": 1732
       },
       "ni": {
         "path": "rules/geoip/ni.yaml",
-        "count": 292
+        "count": 293
       },
       "nl": {
         "path": "rules/geoip/nl.yaml",
-        "count": 81136
+        "count": 80935
       },
       "no": {
         "path": "rules/geoip/no.yaml",
-        "count": 4510
+        "count": 4536
       },
       "np": {
         "path": "rules/geoip/np.yaml",
-        "count": 759
+        "count": 762
       },
       "nr": {
         "path": "rules/geoip/nr.yaml",
-        "count": 124
+        "count": 125
       },
       "nu": {
         "path": "rules/geoip/nu.yaml",
-        "count": 100
+        "count": 105
       },
       "nz": {
         "path": "rules/geoip/nz.yaml",
-        "count": 3896
+        "count": 3889
       },
       "om": {
         "path": "rules/geoip/om.yaml",
-        "count": 634
+        "count": 662
       },
       "pa": {
         "path": "rules/geoip/pa.yaml",
-        "count": 981
+        "count": 983
       },
       "pe": {
         "path": "rules/geoip/pe.yaml",
-        "count": 1984
+        "count": 2008
       },
       "pf": {
         "path": "rules/geoip/pf.yaml",
-        "count": 231
+        "count": 234
       },
       "pg": {
         "path": "rules/geoip/pg.yaml",
-        "count": 362
+        "count": 365
       },
       "ph": {
         "path": "rules/geoip/ph.yaml",
-        "count": 3311
+        "count": 3355
       },
       "pk": {
         "path": "rules/geoip/pk.yaml",
-        "count": 2067
+        "count": 2113
       },
       "pl": {
         "path": "rules/geoip/pl.yaml",
-        "count": 11902
+        "count": 12124
       },
       "pm": {
         "path": "rules/geoip/pm.yaml",
-        "count": 127
+        "count": 128
       },
       "pn": {
         "path": "rules/geoip/pn.yaml",
@@ -8884,7 +8884,7 @@
       },
       "pr": {
         "path": "rules/geoip/pr.yaml",
-        "count": 1096
+        "count": 1105
       },
       "private": {
         "path": "rules/geoip/private.yaml",
@@ -8892,67 +8892,67 @@
       },
       "ps": {
         "path": "rules/geoip/ps.yaml",
-        "count": 466
+        "count": 465
       },
       "pt": {
         "path": "rules/geoip/pt.yaml",
-        "count": 3253
+        "count": 3241
       },
       "pw": {
         "path": "rules/geoip/pw.yaml",
-        "count": 124
+        "count": 125
       },
       "py": {
         "path": "rules/geoip/py.yaml",
-        "count": 697
+        "count": 706
       },
       "qa": {
         "path": "rules/geoip/qa.yaml",
-        "count": 837
+        "count": 836
       },
       "re": {
         "path": "rules/geoip/re.yaml",
-        "count": 294
+        "count": 305
       },
       "ro": {
         "path": "rules/geoip/ro.yaml",
-        "count": 5440
+        "count": 5457
       },
       "rs": {
         "path": "rules/geoip/rs.yaml",
-        "count": 1421
+        "count": 1426
       },
       "ru": {
         "path": "rules/geoip/ru.yaml",
-        "count": 25421
+        "count": 25451
       },
       "rw": {
         "path": "rules/geoip/rw.yaml",
-        "count": 220
+        "count": 221
       },
       "sa": {
         "path": "rules/geoip/sa.yaml",
-        "count": 2428
+        "count": 2458
       },
       "sb": {
         "path": "rules/geoip/sb.yaml",
-        "count": 135
+        "count": 136
       },
       "sc": {
         "path": "rules/geoip/sc.yaml",
-        "count": 4676
+        "count": 5236
       },
       "sd": {
         "path": "rules/geoip/sd.yaml",
-        "count": 215
+        "count": 217
       },
       "se": {
         "path": "rules/geoip/se.yaml",
-        "count": 15143
+        "count": 15271
       },
       "sg": {
         "path": "rules/geoip/sg.yaml",
-        "count": 17531
+        "count": 17665
       },
       "sh": {
         "path": "rules/geoip/sh.yaml",
@@ -8960,7 +8960,7 @@
       },
       "si": {
         "path": "rules/geoip/si.yaml",
-        "count": 1580
+        "count": 1582
       },
       "sj": {
         "path": "rules/geoip/sj.yaml",
@@ -8968,59 +8968,59 @@
       },
       "sk": {
         "path": "rules/geoip/sk.yaml",
-        "count": 1973
+        "count": 1966
       },
       "sl": {
         "path": "rules/geoip/sl.yaml",
-        "count": 182
+        "count": 183
       },
       "sm": {
         "path": "rules/geoip/sm.yaml",
-        "count": 184
+        "count": 186
       },
       "sn": {
         "path": "rules/geoip/sn.yaml",
-        "count": 246
+        "count": 247
       },
       "so": {
         "path": "rules/geoip/so.yaml",
-        "count": 199
+        "count": 200
       },
       "sr": {
         "path": "rules/geoip/sr.yaml",
-        "count": 150
+        "count": 152
       },
       "ss": {
         "path": "rules/geoip/ss.yaml",
-        "count": 182
+        "count": 183
       },
       "st": {
         "path": "rules/geoip/st.yaml",
-        "count": 130
+        "count": 131
       },
       "sv": {
         "path": "rules/geoip/sv.yaml",
-        "count": 471
+        "count": 482
       },
       "sx": {
         "path": "rules/geoip/sx.yaml",
-        "count": 115
+        "count": 116
       },
       "sy": {
         "path": "rules/geoip/sy.yaml",
-        "count": 398
+        "count": 402
       },
       "sz": {
         "path": "rules/geoip/sz.yaml",
-        "count": 159
+        "count": 160
       },
       "tc": {
         "path": "rules/geoip/tc.yaml",
-        "count": 130
+        "count": 131
       },
       "td": {
         "path": "rules/geoip/td.yaml",
-        "count": 178
+        "count": 179
       },
       "telegram": {
         "path": "rules/geoip/telegram.yaml",
@@ -9032,55 +9032,55 @@
       },
       "tg": {
         "path": "rules/geoip/tg.yaml",
-        "count": 158
+        "count": 159
       },
       "th": {
         "path": "rules/geoip/th.yaml",
-        "count": 3638
+        "count": 3702
       },
       "tj": {
         "path": "rules/geoip/tj.yaml",
-        "count": 274
+        "count": 277
       },
       "tk": {
         "path": "rules/geoip/tk.yaml",
-        "count": 111
+        "count": 112
       },
       "tl": {
         "path": "rules/geoip/tl.yaml",
-        "count": 184
+        "count": 185
       },
       "tm": {
         "path": "rules/geoip/tm.yaml",
-        "count": 163
+        "count": 162
       },
       "tn": {
         "path": "rules/geoip/tn.yaml",
-        "count": 352
+        "count": 355
       },
       "to": {
         "path": "rules/geoip/to.yaml",
-        "count": 127
+        "count": 128
       },
       "tor": {
         "path": "rules/geoip/tor.yaml",
-        "count": 691
+        "count": 713
       },
       "tr": {
         "path": "rules/geoip/tr.yaml",
-        "count": 6100
+        "count": 6133
       },
       "tt": {
         "path": "rules/geoip/tt.yaml",
-        "count": 292
+        "count": 294
       },
       "tv": {
         "path": "rules/geoip/tv.yaml",
-        "count": 119
+        "count": 120
       },
       "tw": {
         "path": "rules/geoip/tw.yaml",
-        "count": 5010
+        "count": 5053
       },
       "twitter": {
         "path": "rules/geoip/twitter.yaml",
@@ -9088,15 +9088,15 @@
       },
       "tz": {
         "path": "rules/geoip/tz.yaml",
-        "count": 540
+        "count": 542
       },
       "ua": {
         "path": "rules/geoip/ua.yaml",
-        "count": 7875
+        "count": 7895
       },
       "ug": {
         "path": "rules/geoip/ug.yaml",
-        "count": 382
+        "count": 383
       },
       "um": {
         "path": "rules/geoip/um.yaml",
@@ -9104,31 +9104,31 @@
       },
       "us": {
         "path": "rules/geoip/us.yaml",
-        "count": 259989
+        "count": 261294
       },
       "uy": {
         "path": "rules/geoip/uy.yaml",
-        "count": 433
+        "count": 434
       },
       "uz": {
         "path": "rules/geoip/uz.yaml",
-        "count": 796
+        "count": 799
       },
       "va": {
         "path": "rules/geoip/va.yaml",
-        "count": 115
+        "count": 116
       },
       "vc": {
         "path": "rules/geoip/vc.yaml",
-        "count": 160
+        "count": 161
       },
       "ve": {
         "path": "rules/geoip/ve.yaml",
-        "count": 1662
+        "count": 1677
       },
       "vg": {
         "path": "rules/geoip/vg.yaml",
-        "count": 624
+        "count": 634
       },
       "vi": {
         "path": "rules/geoip/vi.yaml",
@@ -9136,43 +9136,43 @@
       },
       "vn": {
         "path": "rules/geoip/vn.yaml",
-        "count": 3911
+        "count": 3939
       },
       "vu": {
         "path": "rules/geoip/vu.yaml",
-        "count": 292
+        "count": 293
       },
       "wf": {
         "path": "rules/geoip/wf.yaml",
-        "count": 96
+        "count": 97
       },
       "ws": {
         "path": "rules/geoip/ws.yaml",
-        "count": 148
+        "count": 149
       },
       "xk": {
         "path": "rules/geoip/xk.yaml",
-        "count": 109
+        "count": 110
       },
       "ye": {
         "path": "rules/geoip/ye.yaml",
-        "count": 241
+        "count": 246
       },
       "yt": {
         "path": "rules/geoip/yt.yaml",
-        "count": 120
+        "count": 121
       },
       "za": {
         "path": "rules/geoip/za.yaml",
-        "count": 5862
+        "count": 5610
       },
       "zm": {
         "path": "rules/geoip/zm.yaml",
-        "count": 302
+        "count": 303
       },
       "zw": {
         "path": "rules/geoip/zw.yaml",
-        "count": 353
+        "count": 355
       }
     },
     "lite/geosite": {
