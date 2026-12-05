@@ -1,14 +1,14 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "153578760b18c9f01ad2e60ec98c59534c88c98e",
+  "upstream_sha": "1f909239a05c9c90b69ec153dfdd20477b9aba44",
   "categories": {
-    "geosite": 2030,
+    "geosite": 2038,
     "geoip": 260,
     "lite/geosite": 24,
     "lite/geoip": 12
   },
-  "asn_count": 83624,
+  "asn_count": 83800,
   "asn_mode": "native-asn-all; published-cidr-snapshots-daily-refresh",
   "rules": {
     "geosite": {
@@ -1050,7 +1050,11 @@
       },
       "bybit": {
         "path": "rules/geosite/bybit.yaml",
-        "count": 16
+        "count": 22
+      },
+      "bybit@telemetry": {
+        "path": "rules/geosite/bybit@telemetry.yaml",
+        "count": 2
       },
       "bytedance-ai-!cn": {
         "path": "rules/geosite/bytedance-ai-!cn.yaml",
@@ -1066,7 +1070,7 @@
       },
       "bytedance@!cn": {
         "path": "rules/geosite/bytedance@!cn.yaml",
-        "count": 54
+        "count": 55
       },
       "bytedance@ads": {
         "path": "rules/geosite/bytedance@ads.yaml",
@@ -1158,23 +1162,31 @@
       },
       "category-ads-all": {
         "path": "rules/geosite/category-ads-all.yaml",
-        "count": 909
+        "count": 911
+      },
+      "category-ads-all@!cn": {
+        "path": "rules/geosite/category-ads-all@!cn.yaml",
+        "count": 3
       },
       "category-ads-all@ads": {
         "path": "rules/geosite/category-ads-all@ads.yaml",
-        "count": 780
+        "count": 782
       },
       "category-ads-all@telemetry": {
         "path": "rules/geosite/category-ads-all@telemetry.yaml",
-        "count": 196
+        "count": 198
       },
       "category-ads-and-telemetry": {
         "path": "rules/geosite/category-ads-and-telemetry.yaml",
-        "count": 890
+        "count": 892
+      },
+      "category-ads-and-telemetry@!cn": {
+        "path": "rules/geosite/category-ads-and-telemetry@!cn.yaml",
+        "count": 3
       },
       "category-ads-and-telemetry@ads": {
         "path": "rules/geosite/category-ads-and-telemetry@ads.yaml",
-        "count": 736
+        "count": 738
       },
       "category-ads-and-telemetry@cn": {
         "path": "rules/geosite/category-ads-and-telemetry@cn.yaml",
@@ -1182,7 +1194,7 @@
       },
       "category-ads-and-telemetry@telemetry": {
         "path": "rules/geosite/category-ads-and-telemetry@telemetry.yaml",
-        "count": 237
+        "count": 239
       },
       "category-ads-ir": {
         "path": "rules/geosite/category-ads-ir.yaml",
@@ -1190,19 +1202,23 @@
       },
       "category-ads": {
         "path": "rules/geosite/category-ads.yaml",
-        "count": 849
+        "count": 851
+      },
+      "category-ads@!cn": {
+        "path": "rules/geosite/category-ads@!cn.yaml",
+        "count": 3
       },
       "category-ads@ads": {
         "path": "rules/geosite/category-ads@ads.yaml",
-        "count": 736
+        "count": 738
       },
       "category-ads@telemetry": {
         "path": "rules/geosite/category-ads@telemetry.yaml",
-        "count": 196
+        "count": 198
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 223
+        "count": 227
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1210,15 +1226,15 @@
       },
       "category-ai-!cn@ads": {
         "path": "rules/geosite/category-ai-!cn@ads.yaml",
-        "count": 4
+        "count": 6
       },
       "category-ai-!cn@telemetry": {
         "path": "rules/geosite/category-ai-!cn@telemetry.yaml",
-        "count": 7
+        "count": 9
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 223
+        "count": 227
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1226,11 +1242,11 @@
       },
       "category-ai-chat-!cn@ads": {
         "path": "rules/geosite/category-ai-chat-!cn@ads.yaml",
-        "count": 4
+        "count": 6
       },
       "category-ai-chat-!cn@telemetry": {
         "path": "rules/geosite/category-ai-chat-!cn@telemetry.yaml",
-        "count": 7
+        "count": 9
       },
       "category-ai-cn": {
         "path": "rules/geosite/category-ai-cn.yaml",
@@ -1338,11 +1354,19 @@
       },
       "category-cn-expat": {
         "path": "rules/geosite/category-cn-expat.yaml",
-        "count": 384
+        "count": 387
       },
       "category-cn-expat@!cn": {
         "path": "rules/geosite/category-cn-expat@!cn.yaml",
-        "count": 384
+        "count": 387
+      },
+      "category-cn-expat@ads": {
+        "path": "rules/geosite/category-cn-expat@ads.yaml",
+        "count": 3
+      },
+      "category-cn-expat@telemetry": {
+        "path": "rules/geosite/category-cn-expat@telemetry.yaml",
+        "count": 1
       },
       "category-collaborate-cn": {
         "path": "rules/geosite/category-collaborate-cn.yaml",
@@ -1386,11 +1410,15 @@
       },
       "category-cryptocurrency": {
         "path": "rules/geosite/category-cryptocurrency.yaml",
-        "count": 241
+        "count": 247
       },
       "category-cryptocurrency@cn": {
         "path": "rules/geosite/category-cryptocurrency@cn.yaml",
         "count": 1
+      },
+      "category-cryptocurrency@telemetry": {
+        "path": "rules/geosite/category-cryptocurrency@telemetry.yaml",
+        "count": 2
       },
       "category-ddns": {
         "path": "rules/geosite/category-ddns.yaml",
@@ -1522,7 +1550,7 @@
       },
       "category-entertainment@!cn": {
         "path": "rules/geosite/category-entertainment@!cn.yaml",
-        "count": 40
+        "count": 41
       },
       "category-entertainment@ads": {
         "path": "rules/geosite/category-entertainment@ads.yaml",
@@ -1986,11 +2014,15 @@
       },
       "category-telemetry": {
         "path": "rules/geosite/category-telemetry.yaml",
-        "count": 237
+        "count": 239
+      },
+      "category-telemetry@!cn": {
+        "path": "rules/geosite/category-telemetry@!cn.yaml",
+        "count": 1
       },
       "category-telemetry@ads": {
         "path": "rules/geosite/category-telemetry@ads.yaml",
-        "count": 196
+        "count": 198
       },
       "category-telemetry@cn": {
         "path": "rules/geosite/category-telemetry@cn.yaml",
@@ -1998,7 +2030,7 @@
       },
       "category-telemetry@telemetry": {
         "path": "rules/geosite/category-telemetry@telemetry.yaml",
-        "count": 237
+        "count": 239
       },
       "category-tm": {
         "path": "rules/geosite/category-tm.yaml",
@@ -3310,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27250
+        "count": 27255
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
@@ -3334,7 +3366,7 @@
       },
       "gfw": {
         "path": "rules/geosite/gfw.yaml",
-        "count": 4465
+        "count": 4468
       },
       "gfycat": {
         "path": "rules/geosite/gfycat.yaml",
@@ -3810,7 +3842,7 @@
       },
       "huawei@!cn": {
         "path": "rules/geosite/huawei@!cn.yaml",
-        "count": 45
+        "count": 46
       },
       "huawei@ads": {
         "path": "rules/geosite/huawei@ads.yaml",
@@ -5482,15 +5514,15 @@
       },
       "openai": {
         "path": "rules/geosite/openai.yaml",
-        "count": 24
+        "count": 28
       },
       "openai@ads": {
         "path": "rules/geosite/openai@ads.yaml",
-        "count": 4
+        "count": 6
       },
       "openai@telemetry": {
         "path": "rules/geosite/openai@telemetry.yaml",
-        "count": 3
+        "count": 5
       },
       "opencollective": {
         "path": "rules/geosite/opencollective.yaml",
@@ -6938,7 +6970,7 @@
       },
       "tencent@!cn": {
         "path": "rules/geosite/tencent@!cn.yaml",
-        "count": 72
+        "count": 73
       },
       "tencent@ads": {
         "path": "rules/geosite/tencent@ads.yaml",
@@ -7066,7 +7098,7 @@
       },
       "tiktok@!cn": {
         "path": "rules/geosite/tiktok@!cn.yaml",
-        "count": 39
+        "count": 40
       },
       "tiktok@ads": {
         "path": "rules/geosite/tiktok@ads.yaml",
@@ -9284,7 +9316,7 @@
       },
       "cloudflare": {
         "path": "rules/lite/geoip/cloudflare.yaml",
-        "count": 2932
+        "count": 2903
       },
       "cloudfront": {
         "path": "rules/lite/geoip/cloudfront.yaml",
@@ -9292,19 +9324,19 @@
       },
       "cn": {
         "path": "rules/lite/geoip/cn.yaml",
-        "count": 7519
+        "count": 7517
       },
       "facebook": {
         "path": "rules/lite/geoip/facebook.yaml",
-        "count": 123
+        "count": 124
       },
       "google": {
         "path": "rules/lite/geoip/google.yaml",
-        "count": 895
+        "count": 902
       },
       "jp": {
         "path": "rules/lite/geoip/jp.yaml",
-        "count": 3797
+        "count": 3798
       },
       "netflix": {
         "path": "rules/lite/geoip/netflix.yaml",

@@ -9,6 +9,7 @@ domain_set:
 - roovza.launches.appsflyersdk.com
 - roovza.skadsdk.appsflyersdk.com
 domain_suffix_set:
+- analytics.tiktok.com
 - bytedapm.com
 - byteglb.com
 - byteoversea.com
