@@ -170,6 +170,8 @@ domain_suffix_set:
 - a.youdao.com
 - aaid.umeng.com
 - acjs.aliyun.com
+- ad-cdn.qingting.fm
+- ad-cdn.qtfm.cn
 - ad.api.3g.youku.com
 - ad.api.mobile.youku.com
 - ad.api.moji.com
@@ -181,7 +183,9 @@ domain_suffix_set:
 - ad.mail.ru
 - ad.mi.com
 - ad.mobile.youku.com
+- ad.qingting.fm
 - ad.qq.com
+- ad.qtfm.cn
 - ad.qun.qq.com
 - ad.sina.com.cn
 - ad.tencentmusic.com
@@ -213,6 +217,8 @@ domain_suffix_set:
 - adimg.mobile.sina.cn
 - adimg.uve.weibo.com
 - adkwai.com
+- adlaunch.qingting.fm
+- adlaunch.qtfm.cn
 - admetrica.ru
 - admob-cn.com
 - admob.com

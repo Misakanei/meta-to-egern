@@ -104,10 +104,16 @@ domain_suffix_set:
 - acfunchina.net
 - activity-wbsj.com
 - activity-zhendingtech.com
+- ad-cdn.qingting.fm
+- ad-cdn.qtfm.cn
+- ad.qingting.fm
+- ad.qtfm.cn
 - ad.tencentmusic.com
 - adbehavior.ximalaya.com
 - adbkwai.com
 - adkwai.com
+- adlaunch.qingting.fm
+- adlaunch.qtfm.cn
 - ads.service.kugou.com
 - adse.wsa.ximalaya.com
 - adse.ximalaya.com
@@ -568,6 +574,7 @@ domain_suffix_set:
 - qimao.com
 - qingque.cn
 - qingting.fm
+- qingtingfm.com
 - qishui.cn
 - qishui.com
 - qishui.com.cn

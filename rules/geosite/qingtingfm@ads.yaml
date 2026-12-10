@@ -1,0 +1,9 @@
+# Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
+# Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/qingtingfm@ads.yaml
+domain_suffix_set:
+- ad-cdn.qingting.fm
+- ad-cdn.qtfm.cn
+- ad.qingting.fm
+- ad.qtfm.cn
+- adlaunch.qingting.fm
+- adlaunch.qtfm.cn
