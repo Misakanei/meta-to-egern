@@ -1,14 +1,14 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "3acd6e891eec507cd083bcc0753b16fb78f130c7",
+  "upstream_sha": "8600f4938937951c63ab77764e067cc0254ba858",
   "categories": {
     "geosite": 2039,
     "geoip": 260,
     "lite/geosite": 24,
     "lite/geoip": 12
   },
-  "asn_count": 83800,
+  "asn_count": 83815,
   "asn_mode": "native-asn-all; published-cidr-snapshots-daily-refresh",
   "rules": {
     "geosite": {
@@ -3342,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27260
+        "count": 27261
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
@@ -3366,7 +3366,7 @@
       },
       "gfw": {
         "path": "rules/geosite/gfw.yaml",
-        "count": 4468
+        "count": 4470
       },
       "gfycat": {
         "path": "rules/geosite/gfycat.yaml",
@@ -9320,7 +9320,7 @@
       },
       "cloudflare": {
         "path": "rules/lite/geoip/cloudflare.yaml",
-        "count": 2903
+        "count": 2928
       },
       "cloudfront": {
         "path": "rules/lite/geoip/cloudfront.yaml",
@@ -9328,7 +9328,7 @@
       },
       "cn": {
         "path": "rules/lite/geoip/cn.yaml",
-        "count": 7517
+        "count": 7519
       },
       "facebook": {
         "path": "rules/lite/geoip/facebook.yaml",
@@ -9340,11 +9340,11 @@
       },
       "jp": {
         "path": "rules/lite/geoip/jp.yaml",
-        "count": 3798
+        "count": 3797
       },
       "netflix": {
         "path": "rules/lite/geoip/netflix.yaml",
-        "count": 24
+        "count": 23
       },
       "private": {
         "path": "rules/lite/geoip/private.yaml",
