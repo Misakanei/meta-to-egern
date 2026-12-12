@@ -1,10 +1,10 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "8600f4938937951c63ab77764e067cc0254ba858",
+  "upstream_sha": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
   "categories": {
     "geosite": 2039,
-    "geoip": 260,
+    "geoip": 261,
     "lite/geosite": 24,
     "lite/geoip": 12
   },
@@ -350,7 +350,7 @@
       },
       "alphabet": {
         "path": "rules/geosite/alphabet.yaml",
-        "count": 1089
+        "count": 1095
       },
       "alphabet@!cn": {
         "path": "rules/geosite/alphabet@!cn.yaml",
@@ -1218,7 +1218,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 229
+        "count": 237
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 229
+        "count": 237
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1382,7 +1382,7 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8562
+        "count": 8568
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
@@ -1438,7 +1438,7 @@
       },
       "category-dev": {
         "path": "rules/geosite/category-dev.yaml",
-        "count": 701
+        "count": 705
       },
       "category-dev@ads": {
         "path": "rules/geosite/category-dev@ads.yaml",
@@ -3498,11 +3498,11 @@
       },
       "google-deepmind": {
         "path": "rules/geosite/google-deepmind.yaml",
-        "count": 50
+        "count": 57
       },
       "google-gemini": {
         "path": "rules/geosite/google-gemini.yaml",
-        "count": 50
+        "count": 57
       },
       "google-play": {
         "path": "rules/geosite/google-play.yaml",
@@ -3534,7 +3534,7 @@
       },
       "google": {
         "path": "rules/geosite/google.yaml",
-        "count": 1079
+        "count": 1085
       },
       "google@!cn": {
         "path": "rules/geosite/google@!cn.yaml",
@@ -8366,9 +8366,13 @@
         "path": "rules/geoip/cm.yaml",
         "count": 308
       },
+      "cn-without-bgp": {
+        "path": "rules/geoip/cn-without-bgp.yaml",
+        "count": 13417
+      },
       "cn": {
         "path": "rules/geoip/cn.yaml",
-        "count": 5424
+        "count": 5431
       },
       "co": {
         "path": "rules/geoip/co.yaml",
@@ -9100,7 +9104,7 @@
       },
       "tor": {
         "path": "rules/geoip/tor.yaml",
-        "count": 761
+        "count": 752
       },
       "tr": {
         "path": "rules/geoip/tr.yaml",

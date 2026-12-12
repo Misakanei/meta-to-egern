@@ -267,6 +267,7 @@ domain_suffix_set:
 - freebsd.org
 - freebuff.com
 - frescolib.org
+- fsdn.com
 - fury.blog
 - fury.co
 - fury.dev
@@ -570,11 +571,14 @@ domain_suffix_set:
 - sentry.io
 - serverfault.com
 - servicetalk.io
+- sf.net
 - shellcheck.net
 - shields.io
 - snap-telemetry.io
 - snapcraft.io
 - snapstore.io
+- sourceforge.com
+- sourceforge.net
 - sourcegraph.com
 - sourcehut.org
 - sqlite.org
