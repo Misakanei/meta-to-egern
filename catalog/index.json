@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
+  "upstream_sha": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
   "categories": {
     "geosite": 2039,
     "geoip": 261,
@@ -3342,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27261
+        "count": 27268
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
