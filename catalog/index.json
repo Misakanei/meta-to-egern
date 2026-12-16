@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "dbcd3b2df1bb1f71757472d013a1a701c40de16d",
+  "upstream_sha": "c9fce82a780ab84a8e7605a8749dbc2e96e597f1",
   "categories": {
     "geosite": 2039,
     "geoip": 261,
@@ -1218,7 +1218,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 239
+        "count": 240
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 239
+        "count": 240
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1706,7 +1706,7 @@
       },
       "category-ip-geo-detect": {
         "path": "rules/geosite/category-ip-geo-detect.yaml",
-        "count": 1704
+        "count": 1705
       },
       "category-ip-geo-detect@!cn": {
         "path": "rules/geosite/category-ip-geo-detect@!cn.yaml",
@@ -1902,7 +1902,7 @@
       },
       "category-ru": {
         "path": "rules/geosite/category-ru.yaml",
-        "count": 1188
+        "count": 1190
       },
       "category-ru@ads": {
         "path": "rules/geosite/category-ru@ads.yaml",
@@ -3342,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27271
+        "count": 27278
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
@@ -5514,7 +5514,7 @@
       },
       "openai": {
         "path": "rules/geosite/openai.yaml",
-        "count": 28
+        "count": 29
       },
       "openai@ads": {
         "path": "rules/geosite/openai@ads.yaml",
