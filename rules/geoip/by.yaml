@@ -1,14 +1,7 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geoip/by.yaml
 ip_cidr_set:
-- 103.124.167.0/25
-- 103.124.167.128/26
-- 103.124.167.192/27
-- 103.124.167.224/28
-- 103.124.167.240/29
-- 103.124.167.248/30
-- 103.124.167.252/31
-- 103.124.167.254/32
+- 103.124.167.0/24
 - 103.167.18.0/23
 - 103.187.243.0/24
 - 104.28.129.2/31
