@@ -1,14 +1,14 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
+  "upstream_sha": "1774f54180c7c9a84f8002a3de1fafa7c120b2c6",
   "categories": {
     "geosite": 2039,
     "geoip": 261,
     "lite/geosite": 24,
     "lite/geoip": 12
   },
-  "asn_count": 83815,
+  "asn_count": 84075,
   "asn_mode": "native-asn-all; published-cidr-snapshots-daily-refresh",
   "rules": {
     "geosite": {
@@ -522,11 +522,11 @@
       },
       "apple-music": {
         "path": "rules/geosite/apple-music.yaml",
-        "count": 18
+        "count": 19
       },
       "apple-music@cn": {
         "path": "rules/geosite/apple-music@cn.yaml",
-        "count": 7
+        "count": 8
       },
       "apple-pki": {
         "path": "rules/geosite/apple-pki.yaml",
@@ -554,7 +554,7 @@
       },
       "apple": {
         "path": "rules/geosite/apple.yaml",
-        "count": 1671
+        "count": 1673
       },
       "apple@ads": {
         "path": "rules/geosite/apple@ads.yaml",
@@ -562,7 +562,7 @@
       },
       "apple@cn": {
         "path": "rules/geosite/apple@cn.yaml",
-        "count": 302
+        "count": 304
       },
       "appledaily": {
         "path": "rules/geosite/appledaily.yaml",
@@ -1382,7 +1382,7 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8576
+        "count": 8578
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
@@ -1394,7 +1394,7 @@
       },
       "category-companies@cn": {
         "path": "rules/geosite/category-companies@cn.yaml",
-        "count": 843
+        "count": 845
       },
       "category-companies@telemetry": {
         "path": "rules/geosite/category-companies@telemetry.yaml",
@@ -1546,7 +1546,7 @@
       },
       "category-entertainment": {
         "path": "rules/geosite/category-entertainment.yaml",
-        "count": 2166
+        "count": 2168
       },
       "category-entertainment@!cn": {
         "path": "rules/geosite/category-entertainment@!cn.yaml",
@@ -1558,7 +1558,7 @@
       },
       "category-entertainment@cn": {
         "path": "rules/geosite/category-entertainment@cn.yaml",
-        "count": 103
+        "count": 105
       },
       "category-entertainment@telemetry": {
         "path": "rules/geosite/category-entertainment@telemetry.yaml",
@@ -3342,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 27280
+        "count": 26810
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
@@ -3366,7 +3366,7 @@
       },
       "gfw": {
         "path": "rules/geosite/gfw.yaml",
-        "count": 4470
+        "count": 4471
       },
       "gfycat": {
         "path": "rules/geosite/gfycat.yaml",
@@ -4150,11 +4150,11 @@
       },
       "itunes": {
         "path": "rules/geosite/itunes.yaml",
-        "count": 101
+        "count": 102
       },
       "itunes@cn": {
         "path": "rules/geosite/itunes@cn.yaml",
-        "count": 53
+        "count": 54
       },
       "ixbt": {
         "path": "rules/geosite/ixbt.yaml",
@@ -9324,7 +9324,7 @@
       },
       "cloudflare": {
         "path": "rules/lite/geoip/cloudflare.yaml",
-        "count": 2928
+        "count": 2966
       },
       "cloudfront": {
         "path": "rules/lite/geoip/cloudfront.yaml",
@@ -9332,15 +9332,15 @@
       },
       "cn": {
         "path": "rules/lite/geoip/cn.yaml",
-        "count": 7519
+        "count": 7517
       },
       "facebook": {
         "path": "rules/lite/geoip/facebook.yaml",
-        "count": 124
+        "count": 125
       },
       "google": {
         "path": "rules/lite/geoip/google.yaml",
-        "count": 902
+        "count": 907
       },
       "jp": {
         "path": "rules/lite/geoip/jp.yaml",
@@ -9348,7 +9348,7 @@
       },
       "netflix": {
         "path": "rules/lite/geoip/netflix.yaml",
-        "count": 23
+        "count": 24
       },
       "private": {
         "path": "rules/lite/geoip/private.yaml",

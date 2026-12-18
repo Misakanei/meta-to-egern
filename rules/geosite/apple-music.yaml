@@ -1,6 +1,7 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/apple-music.yaml
 domain_set:
+- amp-api-edge.media.apple.com
 - amp-api-edge.music.apple.com
 - amp-api.music.apple.com
 - js-cdn.music.apple.com
