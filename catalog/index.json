@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "1774f54180c7c9a84f8002a3de1fafa7c120b2c6",
+  "upstream_sha": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
   "categories": {
     "geosite": 2039,
     "geoip": 261,
@@ -3342,7 +3342,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 26810
+        "count": 26811
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
@@ -3366,7 +3366,7 @@
       },
       "gfw": {
         "path": "rules/geosite/gfw.yaml",
-        "count": 4471
+        "count": 4474
       },
       "gfycat": {
         "path": "rules/geosite/gfycat.yaml",
