@@ -1,9 +1,9 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
+  "upstream_sha": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
   "categories": {
-    "geosite": 2039,
+    "geosite": 2040,
     "geoip": 261,
     "lite/geosite": 24,
     "lite/geoip": 12
@@ -1218,7 +1218,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 241
+        "count": 249
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 241
+        "count": 249
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1438,7 +1438,7 @@
       },
       "category-dev": {
         "path": "rules/geosite/category-dev.yaml",
-        "count": 705
+        "count": 738
       },
       "category-dev@ads": {
         "path": "rules/geosite/category-dev@ads.yaml",
@@ -1474,7 +1474,7 @@
       },
       "category-ecommerce": {
         "path": "rules/geosite/category-ecommerce.yaml",
-        "count": 1330
+        "count": 1332
       },
       "category-ecommerce@ads": {
         "path": "rules/geosite/category-ecommerce@ads.yaml",
@@ -1566,7 +1566,7 @@
       },
       "category-finance": {
         "path": "rules/geosite/category-finance.yaml",
-        "count": 667
+        "count": 1277
       },
       "category-finance@ads": {
         "path": "rules/geosite/category-finance@ads.yaml",
@@ -1574,11 +1574,11 @@
       },
       "category-finance@cn": {
         "path": "rules/geosite/category-finance@cn.yaml",
-        "count": 1
+        "count": 28
       },
       "category-finance@telemetry": {
         "path": "rules/geosite/category-finance@telemetry.yaml",
-        "count": 1
+        "count": 2
       },
       "category-flight-simulator": {
         "path": "rules/geosite/category-flight-simulator.yaml",
@@ -3342,11 +3342,11 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 26811
+        "count": 26824
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5574
+        "count": 5576
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
@@ -3562,6 +3562,10 @@
       },
       "goproxy": {
         "path": "rules/geosite/goproxy.yaml",
+        "count": 2
+      },
+      "goqsystem": {
+        "path": "rules/geosite/goqsystem.yaml",
         "count": 2
       },
       "gracg": {
@@ -7426,7 +7430,7 @@
       },
       "vercel": {
         "path": "rules/geosite/vercel.yaml",
-        "count": 27
+        "count": 32
       },
       "verisign-pki": {
         "path": "rules/geosite/verisign-pki.yaml",

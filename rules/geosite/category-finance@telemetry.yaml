@@ -2,3 +2,4 @@
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-finance@telemetry.yaml
 domain_suffix_set:
 - clickstream.sberbank.ru
+- paypalbeacon.com
