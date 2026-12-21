@@ -1,9 +1,9 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+  "upstream_sha": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
   "categories": {
-    "geosite": 2040,
+    "geosite": 2041,
     "geoip": 261,
     "lite/geosite": 24,
     "lite/geoip": 12
@@ -1218,7 +1218,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 249
+        "count": 250
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 249
+        "count": 250
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1250,7 +1250,7 @@
       },
       "category-ai-cn": {
         "path": "rules/geosite/category-ai-cn.yaml",
-        "count": 133
+        "count": 140
       },
       "category-ai-ru": {
         "path": "rules/geosite/category-ai-ru.yaml",
@@ -1382,7 +1382,7 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8578
+        "count": 8586
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
@@ -1546,7 +1546,7 @@
       },
       "category-entertainment": {
         "path": "rules/geosite/category-entertainment.yaml",
-        "count": 2168
+        "count": 2190
       },
       "category-entertainment@!cn": {
         "path": "rules/geosite/category-entertainment@!cn.yaml",
@@ -1634,7 +1634,7 @@
       },
       "category-games-!cn": {
         "path": "rules/geosite/category-games-!cn.yaml",
-        "count": 884
+        "count": 906
       },
       "category-games-!cn@ads": {
         "path": "rules/geosite/category-games-!cn@ads.yaml",
@@ -1666,7 +1666,7 @@
       },
       "category-games": {
         "path": "rules/geosite/category-games.yaml",
-        "count": 1081
+        "count": 1103
       },
       "category-games@ads": {
         "path": "rules/geosite/category-games@ads.yaml",
@@ -3342,11 +3342,11 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 26824
+        "count": 26854
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5576
+        "count": 5583
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
@@ -5116,6 +5116,10 @@
         "path": "rules/geosite/mozilla@telemetry.yaml",
         "count": 2
       },
+      "mrbeast": {
+        "path": "rules/geosite/mrbeast.yaml",
+        "count": 8
+      },
       "msi": {
         "path": "rules/geosite/msi.yaml",
         "count": 2
@@ -6142,7 +6146,7 @@
       },
       "riot": {
         "path": "rules/geosite/riot.yaml",
-        "count": 54
+        "count": 76
       },
       "riot@cn": {
         "path": "rules/geosite/riot@cn.yaml",
@@ -7858,7 +7862,7 @@
       },
       "xiaomi-ai": {
         "path": "rules/geosite/xiaomi-ai.yaml",
-        "count": 3
+        "count": 5
       },
       "xiaomi-iot": {
         "path": "rules/geosite/xiaomi-iot.yaml",
