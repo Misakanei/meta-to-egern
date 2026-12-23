@@ -1,7 +1,7 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+  "upstream_sha": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
   "categories": {
     "geosite": 2041,
     "geoip": 261,
