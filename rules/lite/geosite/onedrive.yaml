@@ -2,15 +2,13 @@
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo-lite/geosite/onedrive.yaml
 domain_suffix_set:
 - 1drv.com
+- 1drv.ms
 - livefilestore.com
-- microsoftpersonalcontent.com
-- oneclient.sfx.ms
+- onedrive.co
+- onedrive.co.uk
 - onedrive.com
+- onedrive.eu
 - onedrive.live.com
-- photos.live.com
-- sharepoint.com
-- sharepointonline.com
-- skydrive.wns.windows.com
-- spoprod-a.akamaihd.net
+- onedrive.net
+- onedrive.org
 - storage.live.com
-- storage.msn.com

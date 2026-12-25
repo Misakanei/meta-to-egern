@@ -1,5 +1,11 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-social-media-cn@telemetry.yaml
 domain_suffix_set:
+- beacon.sina.com.cn
 - crash2.zhihu.com
+- log.sina.cn
+- log2.sina.cn
+- sbeacon.sina.com.cn
+- slog.sina.cn
+- slog.sina.com.cn
 - zhihu-web-analytics.zhihu.com

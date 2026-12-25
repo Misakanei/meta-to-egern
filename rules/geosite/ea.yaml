@@ -5,8 +5,6 @@ domain_set:
 - ea.tt.omtrdc.net
 - eaassets-a.akamaihd.net
 - origin-a.akamaihd.net
-- rtm.tnt-ea.com
-- ssl-lvlt.cdn.ea.com
 domain_suffix_set:
 - anthemgame.com
 - anthemthegame.com

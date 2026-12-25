@@ -1,8 +1,6 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-education-cn.yaml
 domain_set:
-- moocs.unipus.cn
-- opencourse.pku.edu.cn
 - study.163.com
 domain_suffix_set:
 - 100tal.com

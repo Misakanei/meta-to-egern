@@ -1,14 +1,14 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "7ba6e2385fa809f4405b7ac8d3dbd5948d799f79",
+  "upstream_sha": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
   "categories": {
-    "geosite": 2041,
+    "geosite": 2050,
     "geoip": 261,
-    "lite/geosite": 24,
+    "lite/geosite": 57,
     "lite/geoip": 12
   },
-  "asn_count": 84075,
+  "asn_count": 84155,
   "asn_mode": "native-asn-all; published-cidr-snapshots-daily-refresh",
   "rules": {
     "geosite": {
@@ -202,7 +202,7 @@
       },
       "adobe": {
         "path": "rules/geosite/adobe.yaml",
-        "count": 260
+        "count": 129
       },
       "adobe@ads": {
         "path": "rules/geosite/adobe@ads.yaml",
@@ -290,7 +290,7 @@
       },
       "alibaba": {
         "path": "rules/geosite/alibaba.yaml",
-        "count": 468
+        "count": 467
       },
       "alibaba@!cn": {
         "path": "rules/geosite/alibaba@!cn.yaml",
@@ -350,7 +350,7 @@
       },
       "alphabet": {
         "path": "rules/geosite/alphabet.yaml",
-        "count": 1098
+        "count": 979
       },
       "alphabet@!cn": {
         "path": "rules/geosite/alphabet@!cn.yaml",
@@ -382,7 +382,7 @@
       },
       "amazon": {
         "path": "rules/geosite/amazon.yaml",
-        "count": 247
+        "count": 237
       },
       "amazon@ads": {
         "path": "rules/geosite/amazon@ads.yaml",
@@ -554,7 +554,7 @@
       },
       "apple": {
         "path": "rules/geosite/apple.yaml",
-        "count": 1673
+        "count": 1668
       },
       "apple@ads": {
         "path": "rules/geosite/apple@ads.yaml",
@@ -846,7 +846,7 @@
       },
       "binance": {
         "path": "rules/geosite/binance.yaml",
-        "count": 45
+        "count": 46
       },
       "bing": {
         "path": "rules/geosite/bing.yaml",
@@ -1066,11 +1066,11 @@
       },
       "bytedance": {
         "path": "rules/geosite/bytedance.yaml",
-        "count": 961
+        "count": 949
       },
       "bytedance@!cn": {
         "path": "rules/geosite/bytedance@!cn.yaml",
-        "count": 55
+        "count": 54
       },
       "bytedance@ads": {
         "path": "rules/geosite/bytedance@ads.yaml",
@@ -1218,7 +1218,7 @@
       },
       "category-ai-!cn": {
         "path": "rules/geosite/category-ai-!cn.yaml",
-        "count": 250
+        "count": 253
       },
       "category-ai-!cn@!cn": {
         "path": "rules/geosite/category-ai-!cn@!cn.yaml",
@@ -1234,7 +1234,7 @@
       },
       "category-ai-chat-!cn": {
         "path": "rules/geosite/category-ai-chat-!cn.yaml",
-        "count": 250
+        "count": 253
       },
       "category-ai-chat-!cn@!cn": {
         "path": "rules/geosite/category-ai-chat-!cn@!cn.yaml",
@@ -1278,7 +1278,7 @@
       },
       "category-bank-cn": {
         "path": "rules/geosite/category-bank-cn.yaml",
-        "count": 60
+        "count": 140
       },
       "category-bank-ir": {
         "path": "rules/geosite/category-bank-ir.yaml",
@@ -1294,7 +1294,7 @@
       },
       "category-bank-ru": {
         "path": "rules/geosite/category-bank-ru.yaml",
-        "count": 362
+        "count": 360
       },
       "category-bank-ru@ads": {
         "path": "rules/geosite/category-bank-ru@ads.yaml",
@@ -1354,11 +1354,11 @@
       },
       "category-cn-expat": {
         "path": "rules/geosite/category-cn-expat.yaml",
-        "count": 387
+        "count": 386
       },
       "category-cn-expat@!cn": {
         "path": "rules/geosite/category-cn-expat@!cn.yaml",
-        "count": 387
+        "count": 386
       },
       "category-cn-expat@ads": {
         "path": "rules/geosite/category-cn-expat@ads.yaml",
@@ -1382,7 +1382,7 @@
       },
       "category-companies": {
         "path": "rules/geosite/category-companies.yaml",
-        "count": 8586
+        "count": 8246
       },
       "category-companies@!cn": {
         "path": "rules/geosite/category-companies@!cn.yaml",
@@ -1410,7 +1410,7 @@
       },
       "category-cryptocurrency": {
         "path": "rules/geosite/category-cryptocurrency.yaml",
-        "count": 247
+        "count": 248
       },
       "category-cryptocurrency@cn": {
         "path": "rules/geosite/category-cryptocurrency@cn.yaml",
@@ -1426,7 +1426,7 @@
       },
       "category-dev-cn": {
         "path": "rules/geosite/category-dev-cn.yaml",
-        "count": 136
+        "count": 149
       },
       "category-dev-cn@ads": {
         "path": "rules/geosite/category-dev-cn@ads.yaml",
@@ -1438,7 +1438,7 @@
       },
       "category-dev": {
         "path": "rules/geosite/category-dev.yaml",
-        "count": 738
+        "count": 735
       },
       "category-dev@ads": {
         "path": "rules/geosite/category-dev@ads.yaml",
@@ -1474,7 +1474,7 @@
       },
       "category-ecommerce": {
         "path": "rules/geosite/category-ecommerce.yaml",
-        "count": 1332
+        "count": 1331
       },
       "category-ecommerce@ads": {
         "path": "rules/geosite/category-ecommerce@ads.yaml",
@@ -1490,7 +1490,7 @@
       },
       "category-education-cn": {
         "path": "rules/geosite/category-education-cn.yaml",
-        "count": 214
+        "count": 212
       },
       "category-education-cn@ads": {
         "path": "rules/geosite/category-education-cn@ads.yaml",
@@ -1506,7 +1506,7 @@
       },
       "category-electronic-cn": {
         "path": "rules/geosite/category-electronic-cn.yaml",
-        "count": 93
+        "count": 97
       },
       "category-emby": {
         "path": "rules/geosite/category-emby.yaml",
@@ -1526,11 +1526,11 @@
       },
       "category-entertainment-cn": {
         "path": "rules/geosite/category-entertainment-cn.yaml",
-        "count": 741
+        "count": 968
       },
       "category-entertainment-cn@ads": {
         "path": "rules/geosite/category-entertainment-cn@ads.yaml",
-        "count": 58
+        "count": 90
       },
       "category-entertainment-cn@cn": {
         "path": "rules/geosite/category-entertainment-cn@cn.yaml",
@@ -1538,15 +1538,15 @@
       },
       "category-entertainment-cn@telemetry": {
         "path": "rules/geosite/category-entertainment-cn@telemetry.yaml",
-        "count": 18
+        "count": 30
       },
       "category-entertainment-ru": {
         "path": "rules/geosite/category-entertainment-ru.yaml",
-        "count": 36
+        "count": 37
       },
       "category-entertainment": {
         "path": "rules/geosite/category-entertainment.yaml",
-        "count": 2191
+        "count": 2183
       },
       "category-entertainment@!cn": {
         "path": "rules/geosite/category-entertainment@!cn.yaml",
@@ -1558,7 +1558,7 @@
       },
       "category-entertainment@cn": {
         "path": "rules/geosite/category-entertainment@cn.yaml",
-        "count": 105
+        "count": 103
       },
       "category-entertainment@telemetry": {
         "path": "rules/geosite/category-entertainment@telemetry.yaml",
@@ -1566,7 +1566,7 @@
       },
       "category-finance": {
         "path": "rules/geosite/category-finance.yaml",
-        "count": 1277
+        "count": 1275
       },
       "category-finance@ads": {
         "path": "rules/geosite/category-finance@ads.yaml",
@@ -1610,7 +1610,7 @@
       },
       "category-forums": {
         "path": "rules/geosite/category-forums.yaml",
-        "count": 114
+        "count": 115
       },
       "category-forums@ads": {
         "path": "rules/geosite/category-forums@ads.yaml",
@@ -1634,7 +1634,7 @@
       },
       "category-games-!cn": {
         "path": "rules/geosite/category-games-!cn.yaml",
-        "count": 906
+        "count": 904
       },
       "category-games-!cn@ads": {
         "path": "rules/geosite/category-games-!cn@ads.yaml",
@@ -1642,7 +1642,7 @@
       },
       "category-games-!cn@cn": {
         "path": "rules/geosite/category-games-!cn@cn.yaml",
-        "count": 37
+        "count": 35
       },
       "category-games-!cn@telemetry": {
         "path": "rules/geosite/category-games-!cn@telemetry.yaml",
@@ -1650,11 +1650,11 @@
       },
       "category-games-cn": {
         "path": "rules/geosite/category-games-cn.yaml",
-        "count": 197
+        "count": 312
       },
       "category-games-cn@ads": {
         "path": "rules/geosite/category-games-cn@ads.yaml",
-        "count": 1
+        "count": 2
       },
       "category-games-cn@cn": {
         "path": "rules/geosite/category-games-cn@cn.yaml",
@@ -1666,15 +1666,15 @@
       },
       "category-games": {
         "path": "rules/geosite/category-games.yaml",
-        "count": 1103
+        "count": 1216
       },
       "category-games@ads": {
         "path": "rules/geosite/category-games@ads.yaml",
-        "count": 3
+        "count": 4
       },
       "category-games@cn": {
         "path": "rules/geosite/category-games@cn.yaml",
-        "count": 37
+        "count": 35
       },
       "category-games@telemetry": {
         "path": "rules/geosite/category-games@telemetry.yaml",
@@ -1778,7 +1778,7 @@
       },
       "category-netdisk-!cn": {
         "path": "rules/geosite/category-netdisk-!cn.yaml",
-        "count": 64
+        "count": 59
       },
       "category-netdisk-!cn@ads": {
         "path": "rules/geosite/category-netdisk-!cn@ads.yaml",
@@ -1834,7 +1834,7 @@
       },
       "category-orgs": {
         "path": "rules/geosite/category-orgs.yaml",
-        "count": 131
+        "count": 123
       },
       "category-orgs@telemetry": {
         "path": "rules/geosite/category-orgs@telemetry.yaml",
@@ -1902,7 +1902,7 @@
       },
       "category-ru": {
         "path": "rules/geosite/category-ru.yaml",
-        "count": 1191
+        "count": 1179
       },
       "category-ru@ads": {
         "path": "rules/geosite/category-ru@ads.yaml",
@@ -1918,7 +1918,7 @@
       },
       "category-scholar-!cn": {
         "path": "rules/geosite/category-scholar-!cn.yaml",
-        "count": 466
+        "count": 465
       },
       "category-scholar-cn": {
         "path": "rules/geosite/category-scholar-cn.yaml",
@@ -1946,7 +1946,7 @@
       },
       "category-social-media-!cn": {
         "path": "rules/geosite/category-social-media-!cn.yaml",
-        "count": 627
+        "count": 625
       },
       "category-social-media-!cn@ads": {
         "path": "rules/geosite/category-social-media-!cn@ads.yaml",
@@ -1962,15 +1962,15 @@
       },
       "category-social-media-cn": {
         "path": "rules/geosite/category-social-media-cn.yaml",
-        "count": 57
+        "count": 117
       },
       "category-social-media-cn@ads": {
         "path": "rules/geosite/category-social-media-cn@ads.yaml",
-        "count": 2
+        "count": 26
       },
       "category-social-media-cn@telemetry": {
         "path": "rules/geosite/category-social-media-cn@telemetry.yaml",
-        "count": 2
+        "count": 8
       },
       "category-social-media-ir": {
         "path": "rules/geosite/category-social-media-ir.yaml",
@@ -2318,7 +2318,19 @@
       },
       "cn": {
         "path": "rules/geosite/cn.yaml",
-        "count": 110177
+        "count": 108629
+      },
+      "cn@ads": {
+        "path": "rules/geosite/cn@ads.yaml",
+        "count": 460
+      },
+      "cn@cn": {
+        "path": "rules/geosite/cn@cn.yaml",
+        "count": 76
+      },
+      "cn@telemetry": {
+        "path": "rules/geosite/cn@telemetry.yaml",
+        "count": 122
       },
       "cnb": {
         "path": "rules/geosite/cnb.yaml",
@@ -2666,7 +2678,7 @@
       },
       "disney": {
         "path": "rules/geosite/disney.yaml",
-        "count": 224
+        "count": 222
       },
       "disney@ads": {
         "path": "rules/geosite/disney@ads.yaml",
@@ -2854,7 +2866,7 @@
       },
       "ea": {
         "path": "rules/geosite/ea.yaml",
-        "count": 165
+        "count": 163
       },
       "eastmoney": {
         "path": "rules/geosite/eastmoney.yaml",
@@ -3342,19 +3354,35 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 26855
+        "count": 26933
+      },
+      "geolocation-!cn@!cn": {
+        "path": "rules/geosite/geolocation-!cn@!cn.yaml",
+        "count": 67
+      },
+      "geolocation-!cn@ads": {
+        "path": "rules/geosite/geolocation-!cn@ads.yaml",
+        "count": 297
+      },
+      "geolocation-!cn@telemetry": {
+        "path": "rules/geosite/geolocation-!cn@telemetry.yaml",
+        "count": 88
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 5583
+        "count": 8597
+      },
+      "geolocation-cn@ads": {
+        "path": "rules/geosite/geolocation-cn@ads.yaml",
+        "count": 460
       },
       "geolocation-cn@cn": {
         "path": "rules/geosite/geolocation-cn@cn.yaml",
-        "count": 73
+        "count": 76
       },
       "geolocation-cn@telemetry": {
         "path": "rules/geosite/geolocation-cn@telemetry.yaml",
-        "count": 12
+        "count": 122
       },
       "gettyimages": {
         "path": "rules/geosite/gettyimages.yaml",
@@ -3414,7 +3442,7 @@
       },
       "github": {
         "path": "rules/geosite/github.yaml",
-        "count": 66
+        "count": 64
       },
       "github1s": {
         "path": "rules/geosite/github1s.yaml",
@@ -3498,11 +3526,11 @@
       },
       "google-deepmind": {
         "path": "rules/geosite/google-deepmind.yaml",
-        "count": 58
+        "count": 61
       },
       "google-gemini": {
         "path": "rules/geosite/google-gemini.yaml",
-        "count": 58
+        "count": 61
       },
       "google-play": {
         "path": "rules/geosite/google-play.yaml",
@@ -3534,7 +3562,7 @@
       },
       "google": {
         "path": "rules/geosite/google.yaml",
-        "count": 1088
+        "count": 969
       },
       "google@!cn": {
         "path": "rules/geosite/google@!cn.yaml",
@@ -3830,7 +3858,11 @@
       },
       "httpdns": {
         "path": "rules/geosite/httpdns.yaml",
-        "count": 22
+        "count": 49
+      },
+      "httpdns@ads": {
+        "path": "rules/geosite/httpdns@ads.yaml",
+        "count": 49
       },
       "huanghuagang": {
         "path": "rules/geosite/huanghuagang.yaml",
@@ -4726,7 +4758,7 @@
       },
       "mailru-group": {
         "path": "rules/geosite/mailru-group.yaml",
-        "count": 301
+        "count": 299
       },
       "mailru-group@ads": {
         "path": "rules/geosite/mailru-group@ads.yaml",
@@ -4738,7 +4770,7 @@
       },
       "mailru": {
         "path": "rules/geosite/mailru.yaml",
-        "count": 301
+        "count": 299
       },
       "mailru@ads": {
         "path": "rules/geosite/mailru@ads.yaml",
@@ -4878,7 +4910,7 @@
       },
       "meta": {
         "path": "rules/geosite/meta.yaml",
-        "count": 557
+        "count": 556
       },
       "meta@ads": {
         "path": "rules/geosite/meta@ads.yaml",
@@ -4918,7 +4950,7 @@
       },
       "microsoft": {
         "path": "rules/geosite/microsoft.yaml",
-        "count": 758
+        "count": 713
       },
       "microsoft@ads": {
         "path": "rules/geosite/microsoft@ads.yaml",
@@ -5106,7 +5138,7 @@
       },
       "mozilla": {
         "path": "rules/geosite/mozilla.yaml",
-        "count": 72
+        "count": 71
       },
       "mozilla@ads": {
         "path": "rules/geosite/mozilla@ads.yaml",
@@ -5494,7 +5526,7 @@
       },
       "onedrive": {
         "path": "rules/geosite/onedrive.yaml",
-        "count": 16
+        "count": 11
       },
       "onekey": {
         "path": "rules/geosite/onekey.yaml",
@@ -5698,11 +5730,11 @@
       },
       "pccw": {
         "path": "rules/geosite/pccw.yaml",
-        "count": 30
+        "count": 29
       },
       "pchome": {
         "path": "rules/geosite/pchome.yaml",
-        "count": 13
+        "count": 12
       },
       "pearson": {
         "path": "rules/geosite/pearson.yaml",
@@ -5714,7 +5746,7 @@
       },
       "peppy": {
         "path": "rules/geosite/peppy.yaml",
-        "count": 10
+        "count": 2
       },
       "peppy@telemetry": {
         "path": "rules/geosite/peppy@telemetry.yaml",
@@ -6102,7 +6134,7 @@
       },
       "reddit": {
         "path": "rules/geosite/reddit.yaml",
-        "count": 12
+        "count": 13
       },
       "redhat": {
         "path": "rules/geosite/redhat.yaml",
@@ -6718,7 +6750,7 @@
       },
       "steam@cn": {
         "path": "rules/geosite/steam@cn.yaml",
-        "count": 19
+        "count": 17
       },
       "steaminventoryhelper": {
         "path": "rules/geosite/steaminventoryhelper.yaml",
@@ -6886,7 +6918,7 @@
       },
       "tbank-ru": {
         "path": "rules/geosite/tbank-ru.yaml",
-        "count": 114
+        "count": 112
       },
       "tcl": {
         "path": "rules/geosite/tcl.yaml",
@@ -7182,7 +7214,11 @@
       },
       "tracker": {
         "path": "rules/geosite/tracker.yaml",
-        "count": 241
+        "count": 240
+      },
+      "tracker@!cn": {
+        "path": "rules/geosite/tracker@!cn.yaml",
+        "count": 11
       },
       "trackernetwork": {
         "path": "rules/geosite/trackernetwork.yaml",
@@ -7434,7 +7470,7 @@
       },
       "vercel": {
         "path": "rules/geosite/vercel.yaml",
-        "count": 32
+        "count": 34
       },
       "verisign-pki": {
         "path": "rules/geosite/verisign-pki.yaml",
@@ -9226,23 +9262,39 @@
     "lite/geosite": {
       "abema": {
         "path": "rules/lite/geosite/abema.yaml",
-        "count": 22
+        "count": 21
       },
       "apple": {
         "path": "rules/lite/geosite/apple.yaml",
-        "count": 1559
+        "count": 1668
+      },
+      "apple@ads": {
+        "path": "rules/lite/geosite/apple@ads.yaml",
+        "count": 5
+      },
+      "apple@cn": {
+        "path": "rules/lite/geosite/apple@cn.yaml",
+        "count": 304
       },
       "applemusic": {
         "path": "rules/lite/geosite/applemusic.yaml",
-        "count": 9
+        "count": 19
+      },
+      "applemusic@cn": {
+        "path": "rules/lite/geosite/applemusic@cn.yaml",
+        "count": 8
       },
       "bahamut": {
         "path": "rules/lite/geosite/bahamut.yaml",
-        "count": 7
+        "count": 5
       },
       "bilibili": {
         "path": "rules/lite/geosite/bilibili.yaml",
-        "count": 115
+        "count": 53
+      },
+      "bilibili@!cn": {
+        "path": "rules/lite/geosite/bilibili@!cn.yaml",
+        "count": 4
       },
       "biliintl": {
         "path": "rules/lite/geosite/biliintl.yaml",
@@ -9250,11 +9302,31 @@
       },
       "cloudflare": {
         "path": "rules/lite/geosite/cloudflare.yaml",
-        "count": 43
+        "count": 76
+      },
+      "cloudflare@cn": {
+        "path": "rules/lite/geosite/cloudflare@cn.yaml",
+        "count": 19
+      },
+      "cloudflare@telemetry": {
+        "path": "rules/lite/geosite/cloudflare@telemetry.yaml",
+        "count": 2
       },
       "cn": {
         "path": "rules/lite/geosite/cn.yaml",
-        "count": 3691
+        "count": 6855
+      },
+      "cn@ads": {
+        "path": "rules/lite/geosite/cn@ads.yaml",
+        "count": 460
+      },
+      "cn@cn": {
+        "path": "rules/lite/geosite/cn@cn.yaml",
+        "count": 76
+      },
+      "cn@telemetry": {
+        "path": "rules/lite/geosite/cn@telemetry.yaml",
+        "count": 122
       },
       "ehentai": {
         "path": "rules/lite/geosite/ehentai.yaml",
@@ -9262,31 +9334,75 @@
       },
       "github": {
         "path": "rules/lite/geosite/github.yaml",
-        "count": 30
+        "count": 64
+      },
+      "github@telemetry": {
+        "path": "rules/lite/geosite/github@telemetry.yaml",
+        "count": 4
       },
       "google": {
         "path": "rules/lite/geosite/google.yaml",
-        "count": 685
+        "count": 969
+      },
+      "google@!cn": {
+        "path": "rules/lite/geosite/google@!cn.yaml",
+        "count": 7
+      },
+      "google@ads": {
+        "path": "rules/lite/geosite/google@ads.yaml",
+        "count": 55
+      },
+      "google@cn": {
+        "path": "rules/lite/geosite/google@cn.yaml",
+        "count": 124
+      },
+      "google@telemetry": {
+        "path": "rules/lite/geosite/google@telemetry.yaml",
+        "count": 5
       },
       "microsoft": {
         "path": "rules/lite/geosite/microsoft.yaml",
-        "count": 664
+        "count": 713
+      },
+      "microsoft@ads": {
+        "path": "rules/lite/geosite/microsoft@ads.yaml",
+        "count": 7
+      },
+      "microsoft@cn": {
+        "path": "rules/lite/geosite/microsoft@cn.yaml",
+        "count": 189
+      },
+      "microsoft@telemetry": {
+        "path": "rules/lite/geosite/microsoft@telemetry.yaml",
+        "count": 17
       },
       "netflix": {
         "path": "rules/lite/geosite/netflix.yaml",
-        "count": 32
+        "count": 24
       },
       "onedrive": {
         "path": "rules/lite/geosite/onedrive.yaml",
-        "count": 13
+        "count": 11
       },
       "openai": {
         "path": "rules/lite/geosite/openai.yaml",
-        "count": 31
+        "count": 29
+      },
+      "openai@ads": {
+        "path": "rules/lite/geosite/openai@ads.yaml",
+        "count": 6
+      },
+      "openai@telemetry": {
+        "path": "rules/lite/geosite/openai@telemetry.yaml",
+        "count": 5
       },
       "pixiv": {
         "path": "rules/lite/geosite/pixiv.yaml",
-        "count": 8
+        "count": 11
+      },
+      "pixiv@ads": {
+        "path": "rules/lite/geosite/pixiv@ads.yaml",
+        "count": 1
       },
       "private": {
         "path": "rules/lite/geosite/private.yaml",
@@ -9294,31 +9410,83 @@
       },
       "proxy": {
         "path": "rules/lite/geosite/proxy.yaml",
-        "count": 1629
+        "count": 5013
+      },
+      "proxy@!cn": {
+        "path": "rules/lite/geosite/proxy@!cn.yaml",
+        "count": 7
+      },
+      "proxy@ads": {
+        "path": "rules/lite/geosite/proxy@ads.yaml",
+        "count": 53
+      },
+      "proxy@telemetry": {
+        "path": "rules/lite/geosite/proxy@telemetry.yaml",
+        "count": 6
       },
       "proxymedia": {
         "path": "rules/lite/geosite/proxymedia.yaml",
-        "count": 0
+        "count": 2183
+      },
+      "proxymedia@!cn": {
+        "path": "rules/lite/geosite/proxymedia@!cn.yaml",
+        "count": 41
+      },
+      "proxymedia@ads": {
+        "path": "rules/lite/geosite/proxymedia@ads.yaml",
+        "count": 9
+      },
+      "proxymedia@cn": {
+        "path": "rules/lite/geosite/proxymedia@cn.yaml",
+        "count": 103
+      },
+      "proxymedia@telemetry": {
+        "path": "rules/lite/geosite/proxymedia@telemetry.yaml",
+        "count": 4
       },
       "spotify": {
         "path": "rules/lite/geosite/spotify.yaml",
-        "count": 26
+        "count": 28
+      },
+      "spotify@ads": {
+        "path": "rules/lite/geosite/spotify@ads.yaml",
+        "count": 3
       },
       "telegram": {
         "path": "rules/lite/geosite/telegram.yaml",
-        "count": 24
+        "count": 21
       },
       "tiktok": {
         "path": "rules/lite/geosite/tiktok.yaml",
-        "count": 32
+        "count": 40
+      },
+      "tiktok@!cn": {
+        "path": "rules/lite/geosite/tiktok@!cn.yaml",
+        "count": 40
+      },
+      "tiktok@ads": {
+        "path": "rules/lite/geosite/tiktok@ads.yaml",
+        "count": 1
       },
       "twitter": {
         "path": "rules/lite/geosite/twitter.yaml",
-        "count": 26
+        "count": 24
+      },
+      "twitter@ads": {
+        "path": "rules/lite/geosite/twitter@ads.yaml",
+        "count": 1
       },
       "youtube": {
         "path": "rules/lite/geosite/youtube.yaml",
         "count": 179
+      },
+      "youtube@ads": {
+        "path": "rules/lite/geosite/youtube@ads.yaml",
+        "count": 1
+      },
+      "youtube@cn": {
+        "path": "rules/lite/geosite/youtube@cn.yaml",
+        "count": 1
       }
     },
     "lite/geoip": {
@@ -9332,7 +9500,7 @@
       },
       "cloudflare": {
         "path": "rules/lite/geoip/cloudflare.yaml",
-        "count": 2966
+        "count": 2991
       },
       "cloudfront": {
         "path": "rules/lite/geoip/cloudfront.yaml",
@@ -9340,11 +9508,11 @@
       },
       "cn": {
         "path": "rules/lite/geoip/cn.yaml",
-        "count": 7517
+        "count": 7513
       },
       "facebook": {
         "path": "rules/lite/geoip/facebook.yaml",
-        "count": 125
+        "count": 127
       },
       "google": {
         "path": "rules/lite/geoip/google.yaml",
@@ -9352,11 +9520,11 @@
       },
       "jp": {
         "path": "rules/lite/geoip/jp.yaml",
-        "count": 3797
+        "count": 3796
       },
       "netflix": {
         "path": "rules/lite/geoip/netflix.yaml",
-        "count": 24
+        "count": 23
       },
       "private": {
         "path": "rules/lite/geoip/private.yaml",

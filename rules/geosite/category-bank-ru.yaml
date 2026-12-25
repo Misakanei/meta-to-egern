@@ -1,8 +1,6 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-bank-ru.yaml
 domain_set:
-- edu.tinkoff.ru
-- education.tbank.ru
 - visor.sberbank.ru
 domain_suffix_set:
 - 2w.ru

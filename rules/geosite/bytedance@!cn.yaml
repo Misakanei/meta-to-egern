@@ -2,7 +2,6 @@
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/bytedance@!cn.yaml
 domain_set:
 - bytedance.map.fastly.net
-- p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 - p16-tiktokcdn-com.akamaized.net
 - roovza-launches.appsflyersdk.com
 - roovza.inapps.appsflyersdk.com

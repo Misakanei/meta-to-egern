@@ -1,6 +1,9 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/geolocation-cn@cn.yaml
 domain_set:
+- account-cn.alibabacloud.com
+- api.alibabacloud.com
+- cn.alibabacloud.com
 - izattime.qcomgeo2.com
 - ntp.aliyun.com
 - ntp.tencent.com
@@ -16,7 +19,7 @@ domain_set:
 - ntp5.tencent.com
 - ntp6.aliyun.com
 - ntp7.aliyun.com
-- time.amazonaws.cn
+- status.alibabacloud.com
 - time.izatcloud.net
 - time.xtracloud.net
 - xtratime.qcomgeo2.com

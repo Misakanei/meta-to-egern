@@ -1,8 +1,5 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/tbank-ru.yaml
-domain_set:
-- edu.tinkoff.ru
-- education.tbank.ru
 domain_suffix_set:
 - 2w.ru
 - 4c.ru

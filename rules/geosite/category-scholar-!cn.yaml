@@ -89,7 +89,6 @@ domain_set:
 - scholar.l.google.com
 - t21.nikkei.co.jp
 - t21ipau.nikkei.co.jp
-- ulrichsweb.serialssolutions.com
 - wrds-www.wharton.upenn.edu
 domain_suffix_set:
 - 1lib.cloud

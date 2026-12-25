@@ -1,13 +1,23 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo-lite/geosite/applemusic.yaml
 domain_set:
-- aod-ssl.itunes.apple.com
-- aod.itunes.apple.com
-- audio-ssl.itunes.apple.com
-- audio.itunes.apple.com
-- mvod.itunes.apple.com
-- streamingaudio.itunes.apple.com
-domain_suffix_set:
-- applemusic.com
-- blobstore.apple.com
+- amp-api-edge.media.apple.com
+- amp-api-edge.music.apple.com
+- amp-api.music.apple.com
+- js-cdn.music.apple.com
 - music.apple.com
+- musicstatus.music.apple.com
+- play.music.apple.com
+- speedysub.music.apple.com
+domain_suffix_set:
+- applemusic.berlin
+- applemusic.co
+- applemusic.com
+- applemusic.com.au
+- applemusic.hamburg
+- applemusic.wang
+- applemusicconnect.com
+- applemusicfestival.com
+- music.apple.com
+- musickit.net
+- wwwapplemusic.com

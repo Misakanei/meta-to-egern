@@ -16,7 +16,6 @@ domain_set:
 - amp-api.podcasts.apple.com
 - aod-ssl.itunes.apple.com
 - aod.itunes.apple.com
-- api.viu.now.com
 - apl-hamivideo.cdn.hinet.net
 - apple-tv-plus-press.apple.com
 - apptrailers.itunes.apple.com
@@ -115,7 +114,6 @@ domain_set:
 - eaassets-a.akamaihd.net
 - efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net
 - entitlements-edge.itunes.apple.com
-- espn.api.edge.bamgrid.com
 - espn.hb.omtrdc.net
 - espndotcom.tt.omtrdc.net
 - f3b7q2p3.ssl.hwcdn.net
@@ -132,10 +130,7 @@ domain_set:
 - hb4bbbbb.pmhcjk.com
 - heads-ak-spotify-com.akamaized.net
 - heads4-ak-spotify-com.akamaized.net
-- hls-amt.itunes.apple.com
 - hls-hamivideo.cdn.hinet.net
-- hls.itunes.apple.com
-- hulu.playback.edge.bamgrid.com
 - i.jeded.com
 - images-eu.ssl-images-amazon.com
 - images-fe.ssl-images-amazon.com
@@ -210,7 +205,6 @@ domain_set:
 - roovza.inapps.appsflyersdk.com
 - roovza.launches.appsflyersdk.com
 - roovza.skadsdk.appsflyersdk.com
-- rtm.tnt-ea.com
 - sandbox.itunes.apple.com
 - scc-hamivideo.cdn.hinet.net
 - scc.ott.hinet.net
@@ -224,7 +218,6 @@ domain_set:
 - speedysub.music.apple.com
 - spotify.map.fastly.net
 - spotify.map.fastlylb.net
-- ssl-lvlt.cdn.ea.com
 - static-hamivideo.cdn.hinet.net
 - static.siege-amazon.com
 - steambroadcast.akamaized.net
@@ -252,7 +245,6 @@ domain_set:
 - tlmr-hamivideo2.cdn.hinet.net
 - tmdb-image-prod.b-cdn.net
 - tmdb-web-image-prod.b-cdn.net
-- tv.applemusic.com
 - tvcastlive-hamivideo.cdn.hinet.net
 - ubisoft-orbit-savegames.s3.amazonaws.com
 - ubisoft-uplay-savegames.s3.amazonaws.com
@@ -283,7 +275,6 @@ domain_set:
 - ubistatic9-a.akamaihd.net
 - universal-activity-service.itunes.apple.com
 - upp.itunes.apple.com
-- uts-api.itunes.apple.com
 - videos-rockstargames-com.akamaized.net
 - vod-abematv.akamaized.net
 - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
@@ -578,6 +569,7 @@ domain_suffix_set:
 - daznservices.com
 - deadspacegame.com
 - deezer.com
+- delta-dubbing.online
 - demonware.net
 - denfaminicogamer.jp
 - dengekionline.com

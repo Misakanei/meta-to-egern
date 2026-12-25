@@ -203,7 +203,6 @@ domain_set:
 - rsshub.woodland.cafe
 - rsshub2.asailor.org
 - rt.services.visualstudio.com
-- sa78gs.wpc.edgecastcdn.net
 - sentry-ng.g.smailru.net
 - sentry.dev-my.com
 - sentry.dev-my.games
@@ -216,7 +215,6 @@ domain_set:
 - sentry.rustore.ru
 - sentry.viqeo.tv
 - sentry.wb.ru
-- sni1dcb6gl.wpc.edgecastcdn.net
 - srch-telemeter10.g.smailru.net
 - stacks.vk-portal.net
 - stats.avito.ru
@@ -489,7 +487,6 @@ domain_suffix_set:
 - 24hrs.ca
 - 24porn.com
 - 24porn.pro
-- 265.com
 - 265sdwe3.com
 - 2789av.com
 - 27mmwmmw.top
@@ -867,6 +864,7 @@ domain_suffix_set:
 - a-msedge.net
 - a-normal-day.com
 - a-teenz.com
+- a.mts.ru
 - a0pple.net
 - a1av.xyz
 - a2z.com
@@ -1003,6 +1001,8 @@ domain_suffix_set:
 - activpn.com
 - actualidad-rt.com
 - aculo.us
+- ad.games.dmm.com
+- ad.mail.ru
 - ad69.com
 - adam.jp
 - adanaatikhaber.com
@@ -1023,6 +1023,7 @@ domain_suffix_set:
 - addyoutube.com
 - adelaidenow.com.au
 - adfox.ru
+- adfox.yandex.ru
 - adgoogle.net
 - adguard-dns.com
 - adguard-dns.io
@@ -1124,6 +1125,7 @@ domain_suffix_set:
 - adinst.com
 - admeld.com
 - admetrica.ru
+- admin.recaptcha.net
 - admob-cn.com
 - admob.com
 - adobe-aemassets-value.com
@@ -1173,12 +1175,20 @@ domain_suffix_set:
 - adpl.org.hk
 - adporn.cc
 - adpornu.xyz
+- ads-api.duolingo.com
 - ads-pixiv.net
 - ads-twitter.com
+- ads.sber.ru
+- ads.viqeo.tv
+- ads.yahoo.com
+- ads.yandex
+- ads.yandex.ru
+- ads.youtube.com
 - adsadvisor.io
 - adsense.com
 - adsensecustomsearchads.com
 - adsenseformobileapps.com
+- adservice.google.com
 - adsgram.ai
 - adskcloud.com
 - adskcloud.net
@@ -1189,6 +1199,7 @@ domain_suffix_set:
 - adtcc.com
 - adtidy.net
 - adtidy.org
+- adtrafficquality.google
 - adult
 - adult-doujin-free-information-bureau.officialblog.jp
 - adult-h.com
@@ -1249,6 +1260,9 @@ domain_suffix_set:
 - adultvideodump.com
 - adultvideotop.com
 - adultvirtualworlds.net
+- adv.vk.com
+- adv.yandex.com
+- adv.yandex.ru
 - advancediddetection.com
 - advanscene.com
 - adventofcode.com
@@ -1256,6 +1270,8 @@ domain_suffix_set:
 - advertfan.com
 - advertisercommunity.com
 - advertiserscommunity.com
+- advertising.adobe.com
+- advertising.apple.com
 - adwords-community.com
 - adwords.com
 - adwordsexpress.com
@@ -1757,6 +1773,7 @@ domain_suffix_set:
 - alpherafs.in
 - alpherafs.my
 - alpinelinux.org
+- alt-ad.mail.ru
 - alt.com
 - altera.co.jp
 - altera.com
@@ -1947,6 +1964,7 @@ domain_suffix_set:
 - amzndns.net
 - amzndns.org
 - amznl.com
+- an.yandex.ru
 - anacams.com
 - anaconda.cloud
 - anaconda.com
@@ -1969,6 +1987,12 @@ domain_suffix_set:
 - analscreen.com
 - analtime.org
 - analvids.com
+- analytics-alv.google.com
+- analytics.cloud.unity3d.com
+- analytics.facebook.com
+- analytics.tiktok.com
+- analytics.vk.com
+- analytics.vpc.duolingo.com
 - analytictech.com
 - anandtech.com
 - anatomy.tv
@@ -2097,11 +2121,15 @@ domain_suffix_set:
 - apat1989.org
 - apexlegends.com
 - apexprint.com.hk
+- api-adservices.apple.com
 - api-extractor.com
+- api-secure.recaptcha.net
+- api-verify.recaptcha.net
 - api.ai
 - api.moomoobull.com
 - api.news
 - api.palworldgame.com
+- api.recaptcha.net
 - api.shuaiapi.com
 - apiary.io
 - apiauto.ru
@@ -2476,9 +2504,12 @@ domain_suffix_set:
 - applw.com
 - appmedia.jp
 - appmediagroup.com
+- appmetrica.yandex.com
+- appmetrica.yandex.net
+- appmetrica.yandex.ru
+- appmetrica.yango.com
 - approvedusedbmw.com
 - apps.evozi.com
-- apps5.oingo.com
 - appshopper.com
 - appsmail.ru
 - appsocks.net
@@ -2926,7 +2957,6 @@ domain_suffix_set:
 - av6k.com
 - av6k.vip
 - avaaz.org
-- avail.googleflights.net
 - avangard.ru
 - avast.com
 - avatara.com
@@ -3900,6 +3930,7 @@ domain_suffix_set:
 - binance.vision
 - binanceapi.com
 - binancecnt.com
+- binancefuture.com
 - binanceru.net
 - binancezh.be
 - binancezh.biz
@@ -4867,6 +4898,7 @@ domain_suffix_set:
 - brookings.edu
 - brotli.org
 - brourou.com
+- browser.events.data.msn.com
 - browser.kagi.com
 - browser.run
 - browserleaks.com
@@ -4876,6 +4908,7 @@ domain_suffix_set:
 - brutaltgp.com
 - bs-adreview.com
 - bs-awh.ne.jp
+- bs.yandex.ru
 - bsappapi.cc
 - bsappapi.com
 - bscdnweb.com
@@ -5099,6 +5132,7 @@ domain_suffix_set:
 - cadmep.com
 - cadoverlay.com
 - cadren.com
+- cafe.github.com
 - cafr.ca
 - cai21.xyz
 - caice.com
@@ -5445,6 +5479,7 @@ domain_suffix_set:
 - cdnvideohub.com
 - cdnxxx-proxy.co
 - cdnxxx-proxy.xyz
+- cdp.cloud.unity3d.com
 - cdp1998.org
 - cdp2006.org
 - cdpeu.org
@@ -5869,6 +5904,7 @@ domain_suffix_set:
 - claudeusercontent.com
 - clawhub.ai
 - clck.ru
+- clck.yandex.ru
 - clco.cc
 - cldr.unicode.org
 - clearasil.us
@@ -5879,7 +5915,7 @@ domain_suffix_set:
 - click-sec.com
 - click-url.com
 - clickedu.co.uk
-- clickserve.cc-dt.com
+- clickstream.sberbank.ru
 - climate-server.com
 - cline.bot
 - clinica-tibet.ru
@@ -6097,6 +6133,8 @@ domain_suffix_set:
 - collection-3d.com
 - collectionofbestporn.com
 - collective99.com
+- collector.github.com
+- collector.xhamster.com
 - colleee.net
 - collegejournal.com
 - collegepornonly.com
@@ -6156,6 +6194,7 @@ domain_suffix_set:
 - conair.me
 - conan.xxx
 - conda.io
+- config.uca.cloud.unity3d.com
 - connaissancesfinancierespratiques.ca
 - connect-in-canada.com
 - connectcommerce.hk
@@ -6246,6 +6285,7 @@ domain_suffix_set:
 - cotweet.com
 - cougarsexmovies.com
 - counter.social
+- counter.yandex.ru
 - coupang.com
 - coupangcdn.com
 - couplecam.co.uk
@@ -6565,7 +6605,6 @@ domain_suffix_set:
 - dart.dev
 - dartlang.org
 - dartpad.dev
-- dartsearch-cn.net
 - dartsearch.net
 - darwindimensions.com
 - darwinsource.com
@@ -6585,6 +6624,7 @@ domain_suffix_set:
 - data-tscbank.ru
 - data-vocabulary.org
 - data.com
+- data.microsoft.com
 - data18.com
 - databank.ru
 - datacloudmy.com
@@ -6858,6 +6898,7 @@ domain_suffix_set:
 - delltechnologies.com
 - delltechnologiescapital.com
 - delltechnologiesworld.com
+- delta-dubbing.online
 - deltacredit.ru
 - deluxe.com.hk
 - delvenetworks.com
@@ -7732,6 +7773,7 @@ domain_suffix_set:
 - e-szigno.hu
 - e-tugra.com
 - e-zone.com.hk
+- e.mindbox.ru
 - e123.hk
 - e5.sk
 - e53w.com
@@ -9008,6 +9050,7 @@ domain_suffix_set:
 - fcebook.com
 - fcebookk.com
 - fcfacebook.com
+- fcmatch.google.com
 - fcw.xxx
 - fcww0.com
 - fdacebook.info
@@ -9903,6 +9946,7 @@ domain_suffix_set:
 - g.ai
 - g.co
 - g.dev
+- g.mindbox.ru
 - g.page
 - g0v.social
 - g1.com.br
@@ -10110,6 +10154,7 @@ domain_suffix_set:
 - gemfire.net
 - gemfury.com
 - gemini.com
+- gemini.yahoo.com
 - gemma.ai
 - gen.lib.rus.ec
 - genbank.ru
@@ -10509,7 +10554,6 @@ domain_suffix_set:
 - gongkou-cc.sbs
 - gonglchuangl.net
 - gongm.in
-- gongyichuangyi.net
 - gonike.com
 - gonzo-movies.com
 - gonzo.com
@@ -10747,14 +10791,13 @@ domain_suffix_set:
 - google.ws
 - googleacquisitionmigration.com
 - googleadapis.com
+- googleadapis.l.google.com
 - googleads-cn.com
 - googleads.com
 - googleadservices-cn.com
 - googleadservices.com
 - googleanalytics.com
-- googleapis-cn.com
 - googleapis.com
-- googleapps-cn.com
 - googleapps.com
 - googlearth.com
 - googleartproject.com
@@ -10775,7 +10818,6 @@ domain_suffix_set:
 - googlefiber.com
 - googlefiber.net
 - googlefinland.com
-- googleflights-cn.net
 - googlegroups.com
 - googlehosted.com
 - googleideas.com
@@ -10883,6 +10925,8 @@ domain_suffix_set:
 - grannylovesyoungcock.com
 - grannytube.net
 - granulate.io
+- graph-fallback.instagram.com
+- graph.instagram.com
 - graph.org
 - grapheneos.app
 - grapheneos.ca
@@ -10951,11 +10995,9 @@ domain_suffix_set:
 - gshow.com.br
 - gslink.us
 - gsrc.io
-- gstatic-cn.com
 - gstatic.com
 - gsuite.com
 - gt536.top
-- gtm.oasisfeng.com
 - gtricks.com
 - gtv.org
 - gtv1.org
@@ -10994,9 +11036,7 @@ domain_suffix_set:
 - gvlib.com
 - gvm.com.tw
 - gvt0.com
-- gvt1-cn.com
 - gvt1.com
-- gvt2-cn.com
 - gvt2.com
 - gvt3.com
 - gvt5.com
@@ -11534,7 +11574,6 @@ domain_suffix_set:
 - hjb246.top
 - hjb7e9.top
 - hk-pub.com
-- hk.chinamobile.com
 - hk.gradconnection.com
 - hk.jiepang.com
 - hk01.com
@@ -12147,6 +12186,9 @@ domain_suffix_set:
 - i818hk.com
 - i91dz.com
 - iaablog.com
+- iad.apple.com
+- iads.unity3d.com
+- iadsdk.apple.com
 - iafd.com
 - iam.soy
 - iamakamai.com
@@ -12601,6 +12643,7 @@ domain_suffix_set:
 - imtintl.com
 - imzog.com
 - in-bank.ru
+- in.applicationinsights.azure.com
 - inaporn.com
 - inasian.club
 - inbox.ru
@@ -12705,6 +12748,7 @@ domain_suffix_set:
 - insiderintelligence.com
 - insidevoa.com
 - insight.tech
+- insights-collector.gog.com
 - instaadder.com
 - instabang.com
 - instachecker.com
@@ -14531,6 +14575,8 @@ domain_suffix_set:
 - localxlist.org
 - lockestek.com
 - lockobank.ru
+- log-upload-os.hoyoverse.com
+- log.dzen.ru
 - log.rw
 - logi.com
 - logicool.co.jp
@@ -14807,6 +14853,7 @@ domain_suffix_set:
 - mahajantech.com
 - mahjongsoul.com
 - maidonanews.jp
+- mail-ads.google.com
 - mail-carrotquest.io
 - mail.com
 - mail.ru
@@ -14919,6 +14966,7 @@ domain_suffix_set:
 - marketing-cloud.com
 - marketing-nirvana.com
 - marketingcloud.com
+- marketingplatform.google.com
 - marketo.co.uk
 - marketo.com
 - marketo.net
@@ -15127,6 +15175,7 @@ domain_suffix_set:
 - mayijiejie.com
 - maying.co
 - mbeats-tech.com
+- mc.yandex.ru
 - mcadforums.com
 - mcaf.ee
 - mcafee.com
@@ -15324,6 +15373,11 @@ domain_suffix_set:
 - meteorshowersonline.com
 - meteum.ai
 - metib.ru
+- metrics.duolingo.com
+- metrics.viqeo.tv
+- metrika.yandex.com
+- metrika.yandex.net
+- metrika.yandex.ru
 - metro.co.uk
 - metro.taipei
 - metrolife.ca
@@ -15917,6 +15971,7 @@ domain_suffix_set:
 - mobile-icq.com
 - mobile.de
 - mobile01.com
+- mobileads.google.com
 - mobilefacebook.com
 - mobileicq.com
 - mobileid.ru
@@ -16237,6 +16292,9 @@ domain_suffix_set:
 - mrtweet.com
 - mrvideosdesexo.xxx
 - ms-studiosmedia.com
+- ms.dzen.ru
+- ms.vk.com
+- ms.vk.ru
 - ms365surfaceoffer.com
 - ms4dre.com
 - msa-it.org
@@ -17560,6 +17618,7 @@ domain_suffix_set:
 - oath.com
 - oauthz.com
 - objectarx.com
+- obs.mts.ru
 - observable.net
 - obsrvbl.com
 - obutsumania.com
@@ -18039,6 +18098,7 @@ domain_suffix_set:
 - paerosnen.club
 - page.link
 - page3.com
+- pagead.l.google.com
 - pagecdn.com
 - pagecdn.io
 - pages.dev
@@ -18106,6 +18166,7 @@ domain_suffix_set:
 - parstream.net
 - parstream.org
 - partmaker.com
+- partnerad.l.google.com
 - partnerstack.xyz
 - partylikeits1986.org
 - pascherbeatsmonster.com
@@ -18410,6 +18471,8 @@ domain_suffix_set:
 - peoplenews.tw
 - peopo.org
 - pepabo.com
+- perf-events.cloud.unity3d.com
+- perf.cloud.unity3d.com
 - perfect-privacy.com
 - perfectgirls.net
 - perfectgonzo.com
@@ -18588,6 +18651,7 @@ domain_suffix_set:
 - pixapp.net
 - pixar.com
 - pixate.com
+- pixel.facebook.com
 - pixeldrain.com
 - pixelqi.com
 - pixfs.net
@@ -19191,6 +19255,7 @@ domain_suffix_set:
 - prayforchina.net
 - prcleader.org
 - prcm.jp
+- prd-lender.cdp.internal.unity3d.com
 - pre-bmwgroup.jobs
 - predb.me
 - predictivetechnologies.com
@@ -19467,7 +19532,6 @@ domain_suffix_set:
 - qiangwaikan.com
 - qiangyou.org
 - qianmo.tw
-- qiao-cn.com
 - qinav.com
 - qingse.one
 - qise100.com
@@ -19491,7 +19555,6 @@ domain_suffix_set:
 - qorno.com
 - qporno.xxx
 - qprize.com
-- qpx.googleflights.net
 - qq.co.za
 - qq33qq.com
 - qqbs.asia
@@ -19584,6 +19647,7 @@ domain_suffix_set:
 - qzav.tv
 - r-pool.net
 - r-project.org
+- r.mail.ru
 - r0.ru
 - r01.ru
 - r10s.com
@@ -19602,6 +19666,7 @@ domain_suffix_set:
 - rabbitsreviews.com
 - rabota.by
 - racked.com
+- radar.imgsmail.ru
 - radeon.com
 - radgametools.com
 - radian6.com
@@ -19811,8 +19876,6 @@ domain_suffix_set:
 - rebates.jp
 - rebirth-fy.com
 - rebrandly.com
-- recaptcha-cn.net
-- recaptcha.net
 - recelebrity.com
 - reckitt.net
 - reckittbenckiser.com
@@ -19842,6 +19905,7 @@ domain_suffix_set:
 - redditspace.com
 - redditstatic.com
 - redditstatus.com
+- reddituploads.com
 - redfaptube.com
 - redgifs.com
 - redhat.com
@@ -19884,6 +19948,7 @@ domain_suffix_set:
 - registerhulu.com
 - registeridm.com
 - reiporno.com
+- relap.mail.ru
 - relateiq.com
 - religionnews.com
 - remirepo.net
@@ -20269,6 +20334,7 @@ domain_suffix_set:
 - s-nbcnews.com
 - s-rewards.hk
 - s-xoom.com
+- s.mindbox.ru
 - s.team
 - s1s1s1.com
 - s2csntp.miz.nao.ac.jp
@@ -22016,7 +22082,6 @@ domain_suffix_set:
 - supersexeamateur.com
 - supersrv.de
 - superstation.com.tw
-- supertop.co
 - superuser.com
 - supervpn.net
 - superzooi.com
@@ -22261,6 +22326,8 @@ domain_suffix_set:
 - tardigrade.io
 - target
 - target.com
+- target.my.com
+- target.vk.ru
 - targetimg1.com
 - tarkov.com
 - tarr.uspto.gov
@@ -22385,6 +22452,7 @@ domain_suffix_set:
 - telegramdownload.com
 - telekom.com
 - telekom.de
+- telemetry.microsoft.com
 - telemundo.com
 - telerik.com
 - telesco.pe
@@ -22778,7 +22846,10 @@ domain_suffix_set:
 - tiktok.com
 - tiktokcdn-eu.com
 - tiktokcdn-us.com
+- tiktokcdn-us.com.edgesuite.net
 - tiktokcdn.com
+- tiktokcdn.com.akamaized.net
+- tiktokcdn.com.edgesuite.net
 - tiktokd.net
 - tiktokd.org
 - tiktokeu-cdn.com
@@ -22788,6 +22859,8 @@ domain_suffix_set:
 - tiktokshop.com
 - tiktokstaticb.com
 - tiktokv.com
+- tiktokv.com.edgekey.net
+- tiktokv.com.edgesuite.net
 - tiktokv.eu
 - tiktokv.us
 - tiktokvapp.com
@@ -22916,6 +22989,7 @@ domain_suffix_set:
 - toomadporn.pro
 - toon-3d.com
 - toonsexblog.com
+- top-fwz1.mail.ru
 - top.tv
 - top100nl.net
 - top100sexgames.com
@@ -23014,7 +23088,9 @@ domain_suffix_set:
 - tr.com
 - trace-flow.ru
 - tracfone.com
+- tracker-api.my.com
 - tracker.gg
+- tracker.my.com
 - tracker.network
 - tracking-location.com
 - tradeup.com
@@ -23555,6 +23631,7 @@ domain_suffix_set:
 - united.ru
 - unity.com
 - unity3d.com
+- unityads.unity3d.com
 - universalbeijingresort.com
 - universalhorrorunleashed.com
 - universalkidsresort.com
@@ -23877,6 +23954,7 @@ domain_suffix_set:
 - veporn.com
 - vepornhd.club
 - veporno.net
+- vercel-analytics.com
 - vercel-dns.com
 - vercel-insights.com
 - vercel-status.com
@@ -23886,6 +23964,7 @@ domain_suffix_set:
 - vercel.com
 - vercel.dev
 - vercel.events
+- vercel.link
 - vercel.live
 - vercel.pub
 - vercel.sh
@@ -25339,7 +25418,6 @@ domain_suffix_set:
 - www.antd.org
 - www.aolnews.com
 - www.cmoinc.org
-- www.destinationurl.com
 - www.eastturkistan.net
 - www.gmiddle.com
 - www.gmiddle.net
@@ -25350,7 +25428,6 @@ domain_suffix_set:
 - www.moztw.org
 - www.oxid.it
 - www.powerpointninja.com
-- www.pxcc.com
 - www.s4miniarchive.com
 - www.sb
 - www.tablesgenerator.com
@@ -26597,6 +26674,7 @@ domain_suffix_set:
 - ysav184.xyz
 - ysg-link.sbs
 - yskg-ber.buzz
+- ysm.yahoo.com
 - ysporn.com
 - ysx-mm.com
 - yt.be

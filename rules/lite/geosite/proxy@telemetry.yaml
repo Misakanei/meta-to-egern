@@ -1,0 +1,10 @@
+# Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
+# Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo-lite/geosite/proxy@telemetry.yaml
+domain_set:
+- copilot-telemetry-service.githubusercontent.com
+- copilot-telemetry.githubusercontent.com
+- firebaselogging-pa.googleapis.com
+- firebaselogging.googleapis.com
+domain_suffix_set:
+- cafe.github.com
+- collector.github.com

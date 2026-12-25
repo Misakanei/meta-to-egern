@@ -2,5 +2,6 @@
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-games@ads.yaml
 domain_suffix_set:
 - insights-collector.gog.com
+- kurogames-ads.com
 - log-upload-os.hoyoverse.com
 - log-upload.mihoyo.com

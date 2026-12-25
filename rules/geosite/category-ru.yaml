@@ -63,10 +63,8 @@ domain_set:
 - api.dashlytrack.app
 - api.mindbox.cloud
 - api.mindbox.ru
-- arenda.yandex.ru
 - b2.mail.ru
 - beginners-adv.ozon.ru
-- bilet.nspk.ru
 - bs.mail.ru
 - clck.yandex.com
 - clck.yandex.net
@@ -99,8 +97,6 @@ domain_set:
 - dnl-18.geo.kaspersky.com
 - dnl-19.geo.kaspersky.com
 - edge.geo.kaspersky.com
-- edu.tinkoff.ru
-- education.tbank.ru
 - error-tracking.megamarket.tech
 - google-analytics-suite.ozon.ru
 - informer.yandex.ru
@@ -140,9 +136,6 @@ domain_set:
 - mdr.ksn.kaspersky-labs.com
 - metrics.21-school.ru
 - metrika.kontur.ru
-- metro.spb.ru
-- mos.transport.vtb.ru
-- mvideo.edna.io
 - new-adv.ozon.ru
 - p00.upd.kaspersky.com
 - p01.upd.kaspersky.com
@@ -166,7 +159,6 @@ domain_set:
 - p19.upd.kaspersky.com
 - pixel.rustore.ru
 - pixel.yandex.com
-- podorozhnik.spb.ru
 - prodvizhenie-adv.ozon.ru
 - questions-adv.ozon.ru
 - r0.mail.ru
@@ -196,7 +188,6 @@ domain_set:
 - s17.upd.kaspersky.com
 - s18.upd.kaspersky.com
 - s19.upd.kaspersky.com
-- sberpro.vedomosti.ru
 - sentry-ng.g.smailru.net
 - sentry.dev-my.com
 - sentry.dev-my.games
@@ -211,8 +202,6 @@ domain_set:
 - sentry.wb.ru
 - sentry.x5.ru
 - srch-telemeter10.g.smailru.net
-- st-ok-pts.cdn-vk.ru
-- st-ok.cdn-vk.ru
 - stacks.vk-portal.net
 - stats.avito.ru
 - stats.dahlmessenger.com
@@ -222,10 +211,8 @@ domain_set:
 - stats.vk-portal.net
 - t.mail.ru
 - target.vk.com
-- taxi.yandex.ru
 - top-staging.mail.ru
 - tracing-http.megamarket.tech
-- transport.mos.ru
 - visor.sberbank.ru
 - web-analytics.wildberries.ru
 - whiteline.mail.ru
@@ -388,6 +375,7 @@ domain_suffix_set:
 - de-rt.org
 - de-rtnews.com
 - de-rtnews.net
+- delta-dubbing.online
 - dert.online
 - dert.site
 - dert.tech

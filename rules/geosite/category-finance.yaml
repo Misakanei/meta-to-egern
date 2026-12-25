@@ -1,8 +1,6 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-finance.yaml
 domain_set:
-- edu.tinkoff.ru
-- education.tbank.ru
 - standchartbank.sc.omtrdc.net
 - standchartbank.tt.omtrdc.net
 - venmo.s3.amazonaws.com

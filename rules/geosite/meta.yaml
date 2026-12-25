@@ -1,7 +1,6 @@
 # Auto-generated from MetaCubeX/meta-rules-dat, branch meta.
 # Source: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/meta.yaml
 domain_set:
-- developers.facebook.com
 - fbcdn-a.akamaihd.net
 domain_suffix_set:
 - aboutfacebook.com
