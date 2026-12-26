@@ -1,9 +1,9 @@
 {
   "source": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "upstream_sha": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+  "upstream_sha": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
   "categories": {
-    "geosite": 2050,
+    "geosite": 2052,
     "geoip": 261,
     "lite/geosite": 57,
     "lite/geoip": 12
@@ -1319,6 +1319,14 @@
       "category-browser-!cn": {
         "path": "rules/geosite/category-browser-!cn.yaml",
         "count": 37
+      },
+      "category-captcha": {
+        "path": "rules/geosite/category-captcha.yaml",
+        "count": 55
+      },
+      "category-captcha@cn": {
+        "path": "rules/geosite/category-captcha@cn.yaml",
+        "count": 3
       },
       "category-cas": {
         "path": "rules/geosite/category-cas.yaml",
@@ -3342,7 +3350,7 @@
       },
       "geetest": {
         "path": "rules/geosite/geetest.yaml",
-        "count": 2
+        "count": 4
       },
       "gemfury": {
         "path": "rules/geosite/gemfury.yaml",
@@ -3354,7 +3362,7 @@
       },
       "geolocation-!cn": {
         "path": "rules/geosite/geolocation-!cn.yaml",
-        "count": 26933
+        "count": 26934
       },
       "geolocation-!cn@!cn": {
         "path": "rules/geosite/geolocation-!cn@!cn.yaml",
@@ -3370,7 +3378,7 @@
       },
       "geolocation-cn": {
         "path": "rules/geosite/geolocation-cn.yaml",
-        "count": 8597
+        "count": 8599
       },
       "geolocation-cn@ads": {
         "path": "rules/geosite/geolocation-cn@ads.yaml",
@@ -3394,7 +3402,7 @@
       },
       "gfw": {
         "path": "rules/geosite/gfw.yaml",
-        "count": 4474
+        "count": 4475
       },
       "gfycat": {
         "path": "rules/geosite/gfycat.yaml",
@@ -7214,7 +7222,7 @@
       },
       "tracker": {
         "path": "rules/geosite/tracker.yaml",
-        "count": 240
+        "count": 244
       },
       "tracker@!cn": {
         "path": "rules/geosite/tracker@!cn.yaml",
@@ -9314,7 +9322,7 @@
       },
       "cn": {
         "path": "rules/lite/geosite/cn.yaml",
-        "count": 6855
+        "count": 6857
       },
       "cn@ads": {
         "path": "rules/lite/geosite/cn@ads.yaml",
@@ -9410,7 +9418,7 @@
       },
       "proxy": {
         "path": "rules/lite/geosite/proxy.yaml",
-        "count": 5013
+        "count": 5014
       },
       "proxy@!cn": {
         "path": "rules/lite/geosite/proxy@!cn.yaml",
